@@ -1,36 +1,37 @@
-# 🧑‍💼 Employee Leave & Attendance Management System
+# 📊 Employee Leave & Attendance Management System
 
-> An end-to-end HR Analytics project developed using **Excel VBA**, **SQL Server (SSMS)** and **Power BI**. This project automates employee record management and provides interactive dashboards for attendance and leave analysis.
+An end-to-end HR Analytics solution built using **Excel VBA**, **SQL Server (SSMS)**, and **Power BI**. This project automates employee attendance management, leave tracking, and HR reporting through an interactive dashboard.
 
 ---
 
 # 📌 Project Overview
 
-The Employee Leave & Attendance Management System is designed to automate employee attendance and leave management while providing HR professionals with meaningful business insights.
-
-The application enables users to perform CRUD (Create, Read, Update and Delete) operations through an Excel VBA interface, stores data securely in SQL Server, and visualizes key HR metrics using Power BI dashboards.
+The Employee Leave & Attendance Management System is designed to streamline HR operations by automating employee attendance and leave management. The system allows HR users to perform CRUD (Create, Read, Update, Delete) operations using an Excel VBA application, securely stores employee data in SQL Server, and provides interactive business insights through Power BI dashboards.
 
 ---
 
 # 🎯 Project Objectives
 
-- Automate employee attendance management
-- Reduce manual data entry
-- Store employee records in SQL Server
-- Perform CRUD operations using Excel VBA
-- Build interactive HR dashboards in Power BI
-- Support HR decision-making through analytics
+- Automate employee attendance and leave management.
+- Store employee records in SQL Server.
+- Perform CRUD operations using Excel VBA and Stored Procedures.
+- Analyse attendance, leave, and working hours.
+- Build an interactive HR Analytics dashboard.
 
 ---
 
-# 🛠️ Tools & Technologies
+# 🛠️ Technologies Used
 
-| Tool | Purpose |
-|------|----------|
-| Microsoft Excel VBA | Front-End Application |
-| SQL Server (SSMS) | Database |
-| SQL | Data Management |
-| Power BI Desktop | Dashboard & Reporting |
+| Technology | Purpose |
+|------------|---------|
+| Microsoft Excel VBA | Front-End Data Entry Application |
+| SQL Server (SSMS) | Database Management |
+| SQL | Data Manipulation & Analysis |
+| Stored Procedures | CRUD Operations |
+| SQL Views | Reporting Layer |
+| Power BI | Dashboard & Visualisation |
+| DAX | KPI Calculations |
+| Power Query | Data Transformation |
 | CSV | Initial Dataset |
 
 ---
@@ -44,40 +45,54 @@ Excel VBA Application
 SQL Server Database
         │
         ▼
-Stored Procedures & Views
+Stored Procedures
+        │
+        ▼
+SQL Views
         │
         ▼
 Power BI Dashboard
+        │
+        ▼
+Business Insights
 ```
 
 ---
 
-# 📊 Dataset
+# 📂 Dataset
 
-- Total Employee Records: **1000**
-- Employee Information
-- Attendance Details
-- Leave Information
+The project uses a dataset containing **1000 employee records** with the following information:
+
+- Employee ID
+- Employee Name
+- Department
+- Designation
+- Attendance Date
+- Attendance Status
+- Leave Type
 - Working Hours
-- Department Information
-- Manager Details
+- Manager
+- Email
+- Phone
+- Remarks
 
 ---
 
 # ✨ Key Features
 
-## Excel VBA
+## 📝 Excel VBA Application
 
 - Add Employee
 - Search Employee
 - Update Employee
 - Delete Employee
+- Clear Form
 - SQL Server Connectivity
-- Form Validation
+- User-Friendly Data Entry Interface
 
 ---
 
-## SQL Server
+## 🗄️ SQL Server
 
 ### Database
 
@@ -94,67 +109,78 @@ Employee_Data
 - sp_UpdateEmployee
 - sp_DeleteEmployee
 
-### Views
+### SQL Views
 
 - vw_Attendance_Summary
 - vw_EmployeeAttendanceSummary
 
+### SQL Scripts Included
+
+- Create Database
+- Create Table
+- Stored Procedures
+- Views
+- Sample Queries
+
 ---
 
-## Power BI Dashboard
+# 📊 Power BI Dashboard
 
-### Dashboard Pages
+## HR Dashboard
 
-### 1️⃣ HR Dashboard
-
-Includes:
+The dashboard includes:
 
 - Total Employees
 - Present Employees
 - Absent Employees
-- Leave Employees
+- Employees on Leave
 - Average Working Hours
-- Department Analysis
-- Attendance Analysis
-- Leave Analysis
+- Department-wise Employee Distribution
+- Attendance Trend Analysis
+- Leave Type Analysis
+- Working Hours Analysis
 
-### 2️⃣ About Project
+---
+
+## About Project Page
 
 Displays:
 
 - Project Overview
-- Technologies Used
+- Tools Used
 - Dataset Information
+- Project Features
+- Developer Information
 
 ---
 
 # 📷 Project Screenshots
 
-## HR Dashboard
+## 📊 HR Dashboard
 
-HR_Dashboard.png
-
----
-
-## About Project
-
-About_Project.png
+![HR Dashboard](Screenshots/HR_Dashboard.png)
 
 ---
 
-## Excel VBA Data Entry Form
+## ℹ️ About Project
 
-Excel_Data_Entry_Form.png
-
----
-
-## SQL Server Database
-
-SQL_Database.png
+![About Project](Screenshots/About_Project.png)
 
 ---
 
-# 📁 Project Structure
+## 📝 Excel VBA Data Entry Form
+
+![Excel VBA](Screenshots/Excel_Data_Entry_Form.png)
+
+---
+
+## 🗄️ SQL Server Database
+
+![SQL Server](Screenshots/SQL_Database.png)
+
+---
+
+# 📁 Repository Structure
 
 ```text
 Employee-Leave-Attendance-Management-System
@@ -191,26 +217,18 @@ Employee-Leave-Attendance-Management-System
 
 # 🚀 Getting Started
 
-## Clone the Repository
+## 1. SQL Server Setup
 
-```bash
-git clone https://github.com/yourusername/Employee-Leave-Attendance-Management-System.git
-```
+Run the following SQL scripts in SQL Server Management Studio:
 
----
-
-## SQL Server Setup
-
-1. Open SQL Server Management Studio (SSMS).
-2. Run:
-   - Create_Database.sql
-   - Create_Table.sql
-   - Stored_Procedures.sql
-   - Views.sql
+- Create_Database.sql
+- Create_Table.sql
+- Stored_Procedures.sql
+- Views.sql
 
 ---
 
-## Excel VBA Setup
+## 2. Excel VBA Setup
 
 Open:
 
@@ -218,79 +236,82 @@ Employee_Leave_Attendance_System.xlsm
 
 Enable Macros.
 
-Update the SQL Server instance name inside **modDatabase** if your SQL Server uses a different server name.
+Update the SQL Server connection string in the **modDatabase** module to match your SQL Server instance.
 
 Example:
 
-```
-DESKTOP-GQP95RI\SQLEXPRESS
+```vb
+Data Source=YOUR_SERVER_NAME\SQLEXPRESS
 ```
 
 ---
 
-## Power BI Setup
+## 3. Power BI Setup
 
 Open:
 
 Employee_Leave_Attendance_Dashboard.pbix
 
-Refresh the dataset.
+Refresh the data source.
 
 ---
 
 # 📈 Business Benefits
 
-- Centralized employee records
-- Automated attendance management
-- Reduced manual work
-- Interactive HR reporting
-- Faster decision-making
-- Department-wise attendance analysis
+This solution helps HR teams to:
+
+- Automate attendance management.
+- Reduce manual data entry.
+- Improve data accuracy.
+- Monitor attendance trends.
+- Analyse leave patterns.
+- Support data-driven HR decisions.
 
 ---
 
 # 💡 Skills Demonstrated
 
-- Excel VBA
+- Excel VBA Programming
+- SQL Server Database Design
 - SQL
-- SQL Server
 - Stored Procedures
-- Views
+- SQL Views
 - CRUD Operations
-- Power BI
-- Data Modeling
-- Dashboard Design
-- Business Reporting
+- Power BI Dashboard Development
+- DAX
+- Power Query
+- Data Modelling
+- Business Intelligence
+- Data Visualisation
 
 ---
 
 # 🔮 Future Enhancements
 
-- User Authentication
-- Role-Based Access
+- User Login & Authentication
+- Role-Based Access Control
 - Email Notifications
 - Cloud Database Integration
 - Web-Based Application
+- Mobile-Friendly Interface
 
 ---
 
 # 👩‍💻 Author
 
-**Bowliya Mary R**
+**Bowliya Mary**
 
-Aspiring Data Analyst
+**Aspiring Data Analyst**
 
-Skills:
+### Connect with me
 
-- Excel
-- SQL
-- Power BI
-- Tableau
-- VBA
-- Python (Basics)
+- LinkedIn: https://www.linkedin.com/in/bowliya-mary-2471a2182
+- GitHub: https://github.com/bowliyamaryr
 
 ---
 
-# ⭐ If you found this project useful
+# ⭐ Support
 
-Please consider giving this repository a ⭐ on GitHub.
+If you found this project helpful, please consider giving this repository a ⭐ on GitHub.
+
+Thank you for visiting my project!
