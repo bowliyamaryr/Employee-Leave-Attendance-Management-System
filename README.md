@@ -132,25 +132,25 @@ Displays:
 
 ## HR Dashboard
 
-*(Add screenshot here)*
+HR_Dashboard.png
 
 ---
 
 ## About Project
 
-*(Add screenshot here)*
+About_Project.png
 
 ---
 
 ## Excel VBA Data Entry Form
 
-*(Add screenshot here)*
+Excel_Data_Entry_Form.png
 
 ---
 
 ## SQL Server Database
 
-*(Add screenshot here)*
+SQL_Database.png
 
 ---
 
