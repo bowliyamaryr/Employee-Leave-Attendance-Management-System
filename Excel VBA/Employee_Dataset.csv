@@ -1,0 +1,1001 @@
+Employee_ID,Employee_Name,Department,Designation,Attendance_Date,Attendance_Status,Leave_Type,Working_Hours,Manager,Email,Phone,Remarks
+EMP001,Kiran Raj,Marketing,Executive,22-02-2026,Present,None,9,Suresh Babu,kiran.raj1@company.com,9009660289,Client Meeting
+EMP002,Arun Das,Sales,Team Lead,05-05-2026,Present,None,9,Anitha Raj,arun.das2@company.com,9547617486,Completed Tasks
+EMP003,Varun Reddy,Operations,Team Lead,26-04-2026,Present,None,10,Kavitha Devi,varun.reddy3@company.com,9846575624,Completed Tasks
+EMP004,Kiran Iyer,IT,Team Lead,07-08-2026,Present,None,8,Deepak Nair,kiran.iyer4@company.com,9980870876,Regular Shift
+EMP005,Suresh Iyer,IT,Team Lead,03-09-2026,Present,None,10,Deepak Nair,suresh.iyer5@company.com,9530735233,Training
+EMP006,Anitha Raj,HR,Manager,26-06-2026,Present,None,8,Priya Sharma,anitha.raj6@company.com,9265571006,Completed Tasks
+EMP007,Suresh Reddy,Operations,Team Lead,28-11-2026,Present,None,9,Kavitha Devi,suresh.reddy7@company.com,9661278311,Completed Tasks
+EMP008,Lakshmi Menon,IT,Assistant Manager,30-07-2026,Leave,Sick Leave,0,Deepak Nair,lakshmi.menon8@company.com,9804197811,Personal Leave
+EMP009,Deepak Kumar,Finance,Senior Executive,28-08-2026,Present,None,8,Rahul Kumar,deepak.kumar9@company.com,9412364850,Completed Tasks
+EMP010,Nisha Nair,Sales,Manager,23-02-2026,Present,None,8,Anitha Raj,nisha.nair10@company.com,9387372359,Training
+EMP011,Priya Iyer,Operations,Executive,16-08-2026,Present,None,10,Kavitha Devi,priya.iyer11@company.com,9677294061,Completed Tasks
+EMP012,Vijay Sharma,HR,Executive,12-11-2026,Present,None,8,Priya Sharma,vijay.sharma12@company.com,9817125871,On Time
+EMP013,Pooja Singh,Finance,Analyst,20-11-2026,Present,None,10,Rahul Kumar,pooja.singh13@company.com,9491127951,Training
+EMP014,Lakshmi Sharma,Sales,Team Lead,08-08-2026,Present,None,9,Anitha Raj,lakshmi.sharma14@company.com,9541950507,Training
+EMP015,Kavitha Sharma,IT,Analyst,24-05-2026,Leave,Loss of Pay,0,Deepak Nair,kavitha.sharma15@company.com,9364660026,Approved Leave
+EMP016,Ramesh Iyer,Sales,Executive,24-06-2026,Present,None,8,Anitha Raj,ramesh.iyer16@company.com,9451174637,On Time
+EMP017,Vijay Das,HR,Executive,13-07-2026,Present,None,10,Priya Sharma,vijay.das17@company.com,9332763836,Regular Shift
+EMP018,Suresh Das,Marketing,Executive,04-05-2026,Present,None,10,Suresh Babu,suresh.das18@company.com,9420636227,On Time
+EMP019,Sneha Singh,Operations,Senior Executive,10-01-2026,Present,None,8,Kavitha Devi,sneha.singh19@company.com,9113877462,Training
+EMP020,Kiran Patel,Operations,Team Lead,21-09-2026,Present,None,8,Kavitha Devi,kiran.patel20@company.com,9840625051,Regular Shift
+EMP021,Nisha Iyer,Customer Support,Analyst,15-02-2026,Present,None,10,Arjun Menon,nisha.iyer21@company.com,9855726560,On Time
+EMP022,Deepak Iyer,Sales,Team Lead,11-05-2026,Present,None,9,Anitha Raj,deepak.iyer22@company.com,9978871538,Regular Shift
+EMP023,Lakshmi Reddy,Sales,Team Lead,15-01-2026,Present,None,9,Anitha Raj,lakshmi.reddy23@company.com,9644867457,Regular Shift
+EMP024,Harish Iyer,Marketing,Analyst,09-01-2026,Present,None,9,Suresh Babu,harish.iyer24@company.com,9318126452,Regular Shift
+EMP025,Suresh Singh,Marketing,Analyst,11-08-2026,Absent,Sick Leave,0,Suresh Babu,suresh.singh25@company.com,9047995235,Absent
+EMP026,Deepak Raj,Finance,Analyst,17-10-2026,Present,None,9,Rahul Kumar,deepak.raj26@company.com,9915669189,Client Meeting
+EMP027,Meena Raj,Operations,Senior Executive,30-10-2026,Present,None,8,Kavitha Devi,meena.raj27@company.com,9269965787,On Time
+EMP028,Priya Das,IT,Assistant Manager,29-05-2026,Present,None,10,Deepak Nair,priya.das28@company.com,9838547537,Training
+EMP029,Vijay Singh,Operations,Senior Executive,24-02-2026,Present,None,8,Kavitha Devi,vijay.singh29@company.com,9903692093,Client Meeting
+EMP030,Ajay Patel,IT,Team Lead,15-06-2026,Present,None,10,Deepak Nair,ajay.patel30@company.com,9346938544,Completed Tasks
+EMP031,Priya Singh,HR,Senior Executive,02-10-2026,Present,None,8,Priya Sharma,priya.singh31@company.com,9751811693,On Time
+EMP032,Lakshmi Das,Marketing,Manager,11-01-2026,Present,None,10,Suresh Babu,lakshmi.das32@company.com,9391479039,Regular Shift
+EMP033,Deepak Raj,Finance,Assistant Manager,25-10-2026,Present,None,8,Rahul Kumar,deepak.raj33@company.com,9877278311,Regular Shift
+EMP034,Kavitha Nair,Sales,Team Lead,24-07-2026,Present,None,9,Anitha Raj,kavitha.nair34@company.com,9501455502,Regular Shift
+EMP035,Varun Raj,HR,Manager,24-08-2026,Present,None,10,Priya Sharma,varun.raj35@company.com,9566972947,Training
+EMP036,Kiran Raj,Finance,Analyst,30-06-2026,Absent,Casual Leave,0,Rahul Kumar,kiran.raj36@company.com,9774495245,Absent
+EMP037,Kavitha Das,Finance,Assistant Manager,31-12-2026,Present,None,8,Rahul Kumar,kavitha.das37@company.com,9572446722,Regular Shift
+EMP038,Divya Reddy,HR,Manager,25-11-2026,Present,None,9,Priya Sharma,divya.reddy38@company.com,9042738302,On Time
+EMP039,Ramesh Das,Marketing,Executive,14-09-2026,Present,None,9,Suresh Babu,ramesh.das39@company.com,9478483799,Client Meeting
+EMP040,Varun Singh,IT,Analyst,25-01-2026,Present,None,9,Deepak Nair,varun.singh40@company.com,9771426383,Training
+EMP041,Divya Raj,Operations,Senior Executive,01-11-2026,Present,None,9,Kavitha Devi,divya.raj41@company.com,9295600852,Training
+EMP042,Suresh Das,HR,Senior Executive,12-09-2026,WFH,None,8,Priya Sharma,suresh.das42@company.com,9501866188,Work From Home
+EMP043,Kavitha Menon,Marketing,Executive,29-07-2026,Present,None,10,Suresh Babu,kavitha.menon43@company.com,9656435301,On Time
+EMP044,Nisha Iyer,IT,Assistant Manager,16-07-2026,Half Day,None,4,Deepak Nair,nisha.iyer44@company.com,9824516163,Half Day
+EMP045,Pooja Patel,IT,Analyst,28-10-2026,Present,None,10,Deepak Nair,pooja.patel45@company.com,9269152209,Client Meeting
+EMP046,Rahul Das,Finance,Senior Executive,27-11-2026,Present,None,8,Rahul Kumar,rahul.das46@company.com,9601735028,Regular Shift
+EMP047,Ajay Das,Customer Support,Analyst,03-05-2026,Present,None,9,Arjun Menon,ajay.das47@company.com,9672967758,Client Meeting
+EMP048,Sneha Menon,HR,Manager,25-07-2026,Present,None,10,Priya Sharma,sneha.menon48@company.com,9076528876,Completed Tasks
+EMP049,Harish Menon,Operations,Senior Executive,27-05-2026,Present,None,8,Kavitha Devi,harish.menon49@company.com,9403947925,Client Meeting
+EMP050,Anitha Singh,Finance,Analyst,04-09-2026,Present,None,9,Rahul Kumar,anitha.singh50@company.com,9542571982,Client Meeting
+EMP051,Pooja Reddy,Operations,Senior Executive,16-05-2026,Present,None,8,Kavitha Devi,pooja.reddy51@company.com,9510597203,Completed Tasks
+EMP052,Varun Raj,Customer Support,Analyst,25-05-2026,Present,None,8,Arjun Menon,varun.raj52@company.com,9079131775,Client Meeting
+EMP053,Nisha Iyer,Marketing,Executive,29-09-2026,Present,None,8,Suresh Babu,nisha.iyer53@company.com,9719850543,Client Meeting
+EMP054,Pooja Singh,IT,Analyst,19-08-2026,WFH,None,8,Deepak Nair,pooja.singh54@company.com,9155539907,Work From Home
+EMP055,Vijay Singh,Operations,Senior Executive,14-05-2026,Present,None,10,Kavitha Devi,vijay.singh55@company.com,9712951145,On Time
+EMP056,Varun Raj,Finance,Analyst,13-08-2026,Present,None,8,Rahul Kumar,varun.raj56@company.com,9545158718,Regular Shift
+EMP057,Pooja Iyer,IT,Team Lead,03-02-2026,Present,None,8,Deepak Nair,pooja.iyer57@company.com,9864823008,On Time
+EMP058,Vijay Singh,Marketing,Executive,18-02-2026,Present,None,10,Suresh Babu,vijay.singh58@company.com,9127532146,Regular Shift
+EMP059,Ajay Reddy,Sales,Team Lead,19-11-2026,Present,None,10,Anitha Raj,ajay.reddy59@company.com,9319515019,On Time
+EMP060,Lakshmi Kumar,Marketing,Analyst,18-02-2026,Absent,Casual Leave,0,Suresh Babu,lakshmi.kumar60@company.com,9808451088,Absent
+EMP061,Rahul Raj,Sales,Executive,22-11-2026,Present,None,10,Anitha Raj,rahul.raj61@company.com,9347666419,Regular Shift
+EMP062,Divya Raj,HR,Manager,04-05-2026,Present,None,8,Priya Sharma,divya.raj62@company.com,9061246719,Training
+EMP063,Arun Sharma,Marketing,Manager,03-08-2026,Present,None,9,Suresh Babu,arun.sharma63@company.com,9403739118,On Time
+EMP064,Anitha Das,Customer Support,Executive,11-04-2026,Present,None,10,Arjun Menon,anitha.das64@company.com,9936278865,Training
+EMP065,Ramesh Menon,HR,Senior Executive,10-11-2026,Present,None,9,Priya Sharma,ramesh.menon65@company.com,9352824656,Completed Tasks
+EMP066,Mohan Patel,Customer Support,Analyst,18-06-2026,Present,None,9,Arjun Menon,mohan.patel66@company.com,9305999943,Completed Tasks
+EMP067,Mohan Patel,Operations,Executive,19-09-2026,Present,None,9,Kavitha Devi,mohan.patel67@company.com,9731909187,Regular Shift
+EMP068,Varun Raj,Customer Support,Analyst,23-09-2026,Present,None,10,Arjun Menon,varun.raj68@company.com,9922915894,Training
+EMP069,Mohan Das,Operations,Senior Executive,04-04-2026,Present,None,8,Kavitha Devi,mohan.das69@company.com,9681004824,On Time
+EMP070,Deepak Raj,Sales,Manager,31-12-2026,Present,None,9,Anitha Raj,deepak.raj70@company.com,9950450857,Client Meeting
+EMP071,Priya Menon,HR,Manager,16-04-2026,Present,None,8,Priya Sharma,priya.menon71@company.com,9256489878,Training
+EMP072,Kiran Reddy,Marketing,Manager,21-08-2026,Leave,Earned Leave,0,Suresh Babu,kiran.reddy72@company.com,9815412980,Personal Leave
+EMP073,Meena Iyer,Sales,Manager,27-05-2026,Present,None,8,Anitha Raj,meena.iyer73@company.com,9314704368,On Time
+EMP074,Suresh Sharma,HR,Manager,15-07-2026,WFH,None,8,Priya Sharma,suresh.sharma74@company.com,9083441464,Work From Home
+EMP075,Meena Das,Operations,Senior Executive,15-03-2026,WFH,None,8,Kavitha Devi,meena.das75@company.com,9934957420,Work From Home
+EMP076,Ramesh Reddy,HR,Executive,26-01-2026,Present,None,10,Priya Sharma,ramesh.reddy76@company.com,9967321853,Training
+EMP077,Deepak Das,Sales,Manager,21-03-2026,Present,None,9,Anitha Raj,deepak.das77@company.com,9238476180,Client Meeting
+EMP078,Rahul Singh,Operations,Team Lead,02-03-2026,Present,None,8,Kavitha Devi,rahul.singh78@company.com,9996317264,Training
+EMP079,Varun Sharma,Finance,Senior Executive,21-04-2026,Present,None,8,Rahul Kumar,varun.sharma79@company.com,9703935673,Regular Shift
+EMP080,Kavitha Iyer,IT,Analyst,07-04-2026,Present,None,8,Deepak Nair,kavitha.iyer80@company.com,9076320378,Regular Shift
+EMP081,Nisha Menon,Marketing,Analyst,14-01-2026,Present,None,9,Suresh Babu,nisha.menon81@company.com,9223839417,Training
+EMP082,Deepak Sharma,Finance,Analyst,08-02-2026,Present,None,10,Rahul Kumar,deepak.sharma82@company.com,9379738915,Regular Shift
+EMP083,Nisha Singh,Sales,Team Lead,09-12-2026,Present,None,10,Anitha Raj,nisha.singh83@company.com,9404684621,Regular Shift
+EMP084,Kavitha Reddy,Operations,Executive,30-08-2026,Present,None,10,Kavitha Devi,kavitha.reddy84@company.com,9364541247,Client Meeting
+EMP085,Kiran Sharma,Sales,Manager,08-06-2026,Present,None,8,Anitha Raj,kiran.sharma85@company.com,9025684231,Regular Shift
+EMP086,Lakshmi Sharma,Sales,Team Lead,05-09-2026,Present,None,10,Anitha Raj,lakshmi.sharma86@company.com,9326878695,Regular Shift
+EMP087,Arun Reddy,IT,Assistant Manager,20-03-2026,Present,None,10,Deepak Nair,arun.reddy87@company.com,9185207891,On Time
+EMP088,Harish Iyer,IT,Analyst,21-07-2026,Present,None,8,Deepak Nair,harish.iyer88@company.com,9833833844,On Time
+EMP089,Varun Reddy,Customer Support,Executive,11-08-2026,Present,None,8,Arjun Menon,varun.reddy89@company.com,9142457167,On Time
+EMP090,Varun Patel,HR,Manager,01-09-2026,Present,None,9,Priya Sharma,varun.patel90@company.com,9469750478,Completed Tasks
+EMP091,Rahul Nair,HR,Executive,04-02-2026,Present,None,8,Priya Sharma,rahul.nair91@company.com,9330082454,Client Meeting
+EMP092,Mohan Iyer,Finance,Analyst,11-08-2026,Present,None,8,Rahul Kumar,mohan.iyer92@company.com,9890328446,Completed Tasks
+EMP093,Arun Patel,Finance,Analyst,14-07-2026,Leave,Loss of Pay,0,Rahul Kumar,arun.patel93@company.com,9328208822,Personal Leave
+EMP094,Mohan Raj,Finance,Analyst,30-11-2026,Present,None,9,Rahul Kumar,mohan.raj94@company.com,9865639885,On Time
+EMP095,Divya Kumar,HR,Senior Executive,09-06-2026,Present,None,9,Priya Sharma,divya.kumar95@company.com,9336302992,Regular Shift
+EMP096,Priya Sharma,Sales,Manager,09-02-2026,Present,None,8,Anitha Raj,priya.sharma96@company.com,9580884031,Regular Shift
+EMP097,Suresh Nair,HR,Executive,25-10-2026,Present,None,10,Priya Sharma,suresh.nair97@company.com,9523947436,On Time
+EMP098,Kavitha Singh,HR,Manager,18-10-2026,Present,None,8,Priya Sharma,kavitha.singh98@company.com,9147425566,Training
+EMP099,Sneha Kumar,Marketing,Manager,18-03-2026,Present,None,9,Suresh Babu,sneha.kumar99@company.com,9022224665,Completed Tasks
+EMP100,Divya Singh,Sales,Manager,05-03-2026,Present,None,8,Anitha Raj,divya.singh100@company.com,9604957912,Completed Tasks
+EMP101,Kiran Sharma,Customer Support,Executive,17-11-2026,Present,None,8,Arjun Menon,kiran.sharma101@company.com,9784106627,On Time
+EMP102,Nisha Patel,Marketing,Manager,11-02-2026,Present,None,10,Suresh Babu,nisha.patel102@company.com,9993486216,Regular Shift
+EMP103,Harish Singh,Customer Support,Executive,05-04-2026,Present,None,8,Arjun Menon,harish.singh103@company.com,9048895855,Completed Tasks
+EMP104,Harish Menon,Sales,Manager,24-02-2026,WFH,None,8,Anitha Raj,harish.menon104@company.com,9277393400,Work From Home
+EMP105,Deepak Menon,Sales,Executive,18-03-2026,Present,None,9,Anitha Raj,deepak.menon105@company.com,9064853581,Regular Shift
+EMP106,Pooja Patel,Sales,Executive,30-04-2026,Present,None,10,Anitha Raj,pooja.patel106@company.com,9605818594,Client Meeting
+EMP107,Sneha Reddy,Marketing,Analyst,27-07-2026,Leave,Casual Leave,0,Suresh Babu,sneha.reddy107@company.com,9736035682,Family Function
+EMP108,Vijay Raj,Customer Support,Analyst,07-08-2026,Present,None,10,Arjun Menon,vijay.raj108@company.com,9664434793,On Time
+EMP109,Nisha Raj,Marketing,Analyst,12-09-2026,Present,None,8,Suresh Babu,nisha.raj109@company.com,9143084440,Regular Shift
+EMP110,Priya Singh,HR,Manager,16-11-2026,Present,None,10,Priya Sharma,priya.singh110@company.com,9451120843,Client Meeting
+EMP111,Lakshmi Singh,HR,Executive,06-05-2026,Present,None,9,Priya Sharma,lakshmi.singh111@company.com,9174508314,Client Meeting
+EMP112,Kavitha Reddy,Customer Support,Team Lead,07-02-2026,Present,None,9,Arjun Menon,kavitha.reddy112@company.com,9266810736,Regular Shift
+EMP113,Sneha Reddy,IT,Assistant Manager,02-10-2026,Present,None,10,Deepak Nair,sneha.reddy113@company.com,9371275343,Client Meeting
+EMP114,Nisha Sharma,Finance,Analyst,11-03-2026,Present,None,8,Rahul Kumar,nisha.sharma114@company.com,9713547481,Regular Shift
+EMP115,Suresh Kumar,Finance,Assistant Manager,27-02-2026,Present,None,9,Rahul Kumar,suresh.kumar115@company.com,9272755931,On Time
+EMP116,Kiran Singh,Sales,Manager,01-03-2026,Leave,Earned Leave,0,Anitha Raj,kiran.singh116@company.com,9301133613,Family Function
+EMP117,Divya Reddy,HR,Senior Executive,28-07-2026,Present,None,10,Priya Sharma,divya.reddy117@company.com,9166517904,Regular Shift
+EMP118,Arun Singh,Marketing,Manager,11-02-2026,Present,None,9,Suresh Babu,arun.singh118@company.com,9264919551,Client Meeting
+EMP119,Ramesh Raj,Finance,Analyst,18-04-2026,Present,None,9,Rahul Kumar,ramesh.raj119@company.com,9018876014,On Time
+EMP120,Rahul Das,Marketing,Manager,08-10-2026,Present,None,9,Suresh Babu,rahul.das120@company.com,9432974494,Regular Shift
+EMP121,Ajay Das,IT,Analyst,17-10-2026,Present,None,10,Deepak Nair,ajay.das121@company.com,9068765087,On Time
+EMP122,Meena Patel,Marketing,Manager,19-08-2026,Present,None,8,Suresh Babu,meena.patel122@company.com,9464256386,Regular Shift
+EMP123,Sneha Singh,Finance,Analyst,12-07-2026,Present,None,10,Rahul Kumar,sneha.singh123@company.com,9541311426,Completed Tasks
+EMP124,Pooja Singh,Marketing,Manager,08-01-2026,Present,None,8,Suresh Babu,pooja.singh124@company.com,9594430504,Completed Tasks
+EMP125,Pooja Das,Finance,Senior Executive,26-10-2026,Present,None,9,Rahul Kumar,pooja.das125@company.com,9503412358,Training
+EMP126,Pooja Iyer,Sales,Manager,28-09-2026,Present,None,8,Anitha Raj,pooja.iyer126@company.com,9973241872,Completed Tasks
+EMP127,Meena Reddy,Operations,Executive,25-12-2026,Present,None,8,Kavitha Devi,meena.reddy127@company.com,9255803242,Completed Tasks
+EMP128,Priya Iyer,Finance,Senior Executive,13-01-2026,Present,None,8,Rahul Kumar,priya.iyer128@company.com,9990558599,On Time
+EMP129,Divya Singh,Marketing,Executive,26-06-2026,Present,None,10,Suresh Babu,divya.singh129@company.com,9709513991,Training
+EMP130,Suresh Reddy,Finance,Assistant Manager,06-03-2026,WFH,None,8,Rahul Kumar,suresh.reddy130@company.com,9164481648,Work From Home
+EMP131,Meena Patel,Operations,Team Lead,15-01-2026,Present,None,10,Kavitha Devi,meena.patel131@company.com,9882666854,On Time
+EMP132,Lakshmi Iyer,HR,Manager,13-05-2026,Leave,Sick Leave,0,Priya Sharma,lakshmi.iyer132@company.com,9186316688,Family Function
+EMP133,Ramesh Reddy,HR,Manager,21-03-2026,Present,None,10,Priya Sharma,ramesh.reddy133@company.com,9428347277,Regular Shift
+EMP134,Rahul Raj,HR,Manager,24-02-2026,Leave,Sick Leave,0,Priya Sharma,rahul.raj134@company.com,9246465875,Approved Leave
+EMP135,Arun Kumar,Customer Support,Team Lead,17-09-2026,Present,None,9,Arjun Menon,arun.kumar135@company.com,9042629792,Completed Tasks
+EMP136,Pooja Das,Customer Support,Team Lead,24-09-2026,Present,None,9,Arjun Menon,pooja.das136@company.com,9158503969,Client Meeting
+EMP137,Deepak Nair,Finance,Assistant Manager,05-02-2026,Present,None,8,Rahul Kumar,deepak.nair137@company.com,9696542217,Training
+EMP138,Pooja Kumar,HR,Senior Executive,12-09-2026,Present,None,8,Priya Sharma,pooja.kumar138@company.com,9325410930,Regular Shift
+EMP139,Vijay Nair,Operations,Senior Executive,29-11-2026,Present,None,8,Kavitha Devi,vijay.nair139@company.com,9935688262,Client Meeting
+EMP140,Nisha Iyer,HR,Senior Executive,25-06-2026,Present,None,10,Priya Sharma,nisha.iyer140@company.com,9587314219,On Time
+EMP141,Ajay Kumar,IT,Analyst,09-06-2026,Present,None,9,Deepak Nair,ajay.kumar141@company.com,9846199333,Client Meeting
+EMP142,Divya Reddy,Operations,Team Lead,30-12-2026,Leave,Casual Leave,0,Kavitha Devi,divya.reddy142@company.com,9319253462,Approved Leave
+EMP143,Nisha Das,Operations,Executive,02-12-2026,Present,None,8,Kavitha Devi,nisha.das143@company.com,9733224315,Training
+EMP144,Sneha Iyer,Marketing,Analyst,04-03-2026,Present,None,8,Suresh Babu,sneha.iyer144@company.com,9951345333,Regular Shift
+EMP145,Rahul Iyer,HR,Senior Executive,26-07-2026,Present,None,10,Priya Sharma,rahul.iyer145@company.com,9576487982,On Time
+EMP146,Arun Kumar,Marketing,Analyst,25-01-2026,Present,None,9,Suresh Babu,arun.kumar146@company.com,9374298435,Completed Tasks
+EMP147,Kiran Iyer,IT,Team Lead,13-08-2026,Present,None,8,Deepak Nair,kiran.iyer147@company.com,9833620245,Regular Shift
+EMP148,Lakshmi Sharma,Operations,Senior Executive,16-03-2026,Present,None,9,Kavitha Devi,lakshmi.sharma148@company.com,9078488457,Client Meeting
+EMP149,Ajay Raj,Finance,Analyst,15-02-2026,Present,None,8,Rahul Kumar,ajay.raj149@company.com,9558369312,Client Meeting
+EMP150,Meena Patel,Marketing,Manager,05-01-2026,WFH,None,8,Suresh Babu,meena.patel150@company.com,9202051774,Work From Home
+EMP151,Arun Menon,IT,Analyst,25-07-2026,Present,None,8,Deepak Nair,arun.menon151@company.com,9962112122,Regular Shift
+EMP152,Ramesh Patel,Operations,Team Lead,14-09-2026,Present,None,8,Kavitha Devi,ramesh.patel152@company.com,9225656375,On Time
+EMP153,Vijay Singh,Finance,Senior Executive,23-08-2026,Absent,Sick Leave,0,Rahul Kumar,vijay.singh153@company.com,9595735933,Absent
+EMP154,Meena Kumar,Finance,Assistant Manager,21-04-2026,Present,None,8,Rahul Kumar,meena.kumar154@company.com,9496884069,Training
+EMP155,Varun Menon,Customer Support,Executive,22-07-2026,Present,None,8,Arjun Menon,varun.menon155@company.com,9526511165,Regular Shift
+EMP156,Mohan Menon,Customer Support,Analyst,24-11-2026,Half Day,None,4,Arjun Menon,mohan.menon156@company.com,9277496431,Half Day
+EMP157,Anitha Kumar,Sales,Team Lead,25-09-2026,Present,None,9,Anitha Raj,anitha.kumar157@company.com,9479310602,On Time
+EMP158,Arun Reddy,Customer Support,Team Lead,07-05-2026,Present,None,10,Arjun Menon,arun.reddy158@company.com,9268478297,Training
+EMP159,Ramesh Raj,HR,Executive,11-09-2026,Present,None,10,Priya Sharma,ramesh.raj159@company.com,9233562426,Training
+EMP160,Suresh Iyer,Sales,Team Lead,13-12-2026,Present,None,8,Anitha Raj,suresh.iyer160@company.com,9267221221,Client Meeting
+EMP161,Kavitha Raj,Sales,Manager,27-03-2026,Present,None,10,Anitha Raj,kavitha.raj161@company.com,9788764189,Training
+EMP162,Harish Nair,IT,Team Lead,18-05-2026,Leave,Loss of Pay,0,Deepak Nair,harish.nair162@company.com,9912766461,Family Function
+EMP163,Mohan Kumar,Marketing,Analyst,16-09-2026,Present,None,10,Suresh Babu,mohan.kumar163@company.com,9190289678,Regular Shift
+EMP164,Vijay Nair,Finance,Analyst,22-05-2026,Present,None,10,Rahul Kumar,vijay.nair164@company.com,9864529567,Completed Tasks
+EMP165,Divya Patel,Sales,Team Lead,08-10-2026,Absent,Casual Leave,0,Anitha Raj,divya.patel165@company.com,9113094572,Absent
+EMP166,Arun Sharma,Sales,Manager,03-02-2026,Absent,Casual Leave,0,Anitha Raj,arun.sharma166@company.com,9035769576,Absent
+EMP167,Varun Iyer,Marketing,Analyst,18-02-2026,Present,None,9,Suresh Babu,varun.iyer167@company.com,9260916613,Completed Tasks
+EMP168,Deepak Kumar,Sales,Team Lead,15-10-2026,Absent,Casual Leave,0,Anitha Raj,deepak.kumar168@company.com,9616771098,Absent
+EMP169,Sneha Menon,IT,Assistant Manager,12-09-2026,Present,None,9,Deepak Nair,sneha.menon169@company.com,9403989548,On Time
+EMP170,Priya Nair,HR,Senior Executive,15-09-2026,Present,None,9,Priya Sharma,priya.nair170@company.com,9993096390,Completed Tasks
+EMP171,Sneha Iyer,HR,Executive,16-01-2026,Present,None,9,Priya Sharma,sneha.iyer171@company.com,9207344066,Completed Tasks
+EMP172,Sneha Raj,Operations,Senior Executive,23-12-2026,WFH,None,8,Kavitha Devi,sneha.raj172@company.com,9847477996,Work From Home
+EMP173,Deepak Menon,Operations,Team Lead,05-12-2026,Absent,Casual Leave,0,Kavitha Devi,deepak.menon173@company.com,9284900996,Absent
+EMP174,Anitha Das,Marketing,Analyst,31-12-2026,Present,None,9,Suresh Babu,anitha.das174@company.com,9111222540,On Time
+EMP175,Pooja Kumar,HR,Senior Executive,17-01-2026,Present,None,9,Priya Sharma,pooja.kumar175@company.com,9276030958,Client Meeting
+EMP176,Lakshmi Menon,Sales,Executive,02-04-2026,Present,None,9,Anitha Raj,lakshmi.menon176@company.com,9724265965,Regular Shift
+EMP177,Rahul Singh,IT,Team Lead,05-02-2026,Present,None,10,Deepak Nair,rahul.singh177@company.com,9547756553,Client Meeting
+EMP178,Pooja Kumar,Operations,Team Lead,05-06-2026,Present,None,8,Kavitha Devi,pooja.kumar178@company.com,9267128793,Regular Shift
+EMP179,Mohan Singh,IT,Team Lead,13-02-2026,Present,None,9,Deepak Nair,mohan.singh179@company.com,9821375835,Completed Tasks
+EMP180,Kavitha Sharma,Operations,Senior Executive,06-12-2026,Present,None,9,Kavitha Devi,kavitha.sharma180@company.com,9763531481,Completed Tasks
+EMP181,Meena Singh,Marketing,Executive,05-02-2026,Present,None,10,Suresh Babu,meena.singh181@company.com,9487031567,Client Meeting
+EMP182,Divya Reddy,Marketing,Analyst,26-11-2026,Present,None,10,Suresh Babu,divya.reddy182@company.com,9237971936,Regular Shift
+EMP183,Deepak Patel,Sales,Executive,12-02-2026,Present,None,8,Anitha Raj,deepak.patel183@company.com,9535387640,Completed Tasks
+EMP184,Arun Patel,Sales,Manager,29-11-2026,Present,None,8,Anitha Raj,arun.patel184@company.com,9051834578,Completed Tasks
+EMP185,Priya Raj,IT,Assistant Manager,06-03-2026,Present,None,9,Deepak Nair,priya.raj185@company.com,9108956424,Regular Shift
+EMP186,Rahul Das,Finance,Assistant Manager,02-04-2026,Leave,Sick Leave,0,Rahul Kumar,rahul.das186@company.com,9037621717,Approved Leave
+EMP187,Ramesh Patel,Operations,Senior Executive,22-08-2026,Present,None,10,Kavitha Devi,ramesh.patel187@company.com,9658774629,On Time
+EMP188,Divya Nair,Customer Support,Executive,01-09-2026,Leave,Loss of Pay,0,Arjun Menon,divya.nair188@company.com,9967152778,Family Function
+EMP189,Ramesh Nair,Operations,Senior Executive,30-09-2026,Present,None,9,Kavitha Devi,ramesh.nair189@company.com,9195258034,Regular Shift
+EMP190,Kiran Kumar,IT,Assistant Manager,17-04-2026,Present,None,10,Deepak Nair,kiran.kumar190@company.com,9867402097,Client Meeting
+EMP191,Divya Iyer,IT,Analyst,28-04-2026,Present,None,10,Deepak Nair,divya.iyer191@company.com,9414302378,Regular Shift
+EMP192,Kiran Reddy,Finance,Assistant Manager,09-03-2026,Present,None,8,Rahul Kumar,kiran.reddy192@company.com,9006468009,On Time
+EMP193,Sneha Menon,Marketing,Executive,24-05-2026,Present,None,9,Suresh Babu,sneha.menon193@company.com,9238582128,Completed Tasks
+EMP194,Priya Reddy,Operations,Senior Executive,23-03-2026,Present,None,10,Kavitha Devi,priya.reddy194@company.com,9339443493,Completed Tasks
+EMP195,Deepak Iyer,Sales,Executive,30-08-2026,Present,None,10,Anitha Raj,deepak.iyer195@company.com,9748306202,Regular Shift
+EMP196,Kiran Iyer,HR,Manager,30-10-2026,Present,None,10,Priya Sharma,kiran.iyer196@company.com,9279095307,On Time
+EMP197,Pooja Reddy,Customer Support,Analyst,22-04-2026,Present,None,8,Arjun Menon,pooja.reddy197@company.com,9326971821,Client Meeting
+EMP198,Deepak Patel,Operations,Team Lead,07-01-2026,Present,None,9,Kavitha Devi,deepak.patel198@company.com,9065717146,Regular Shift
+EMP199,Pooja Singh,Finance,Senior Executive,02-05-2026,Present,None,8,Rahul Kumar,pooja.singh199@company.com,9521091964,Regular Shift
+EMP200,Priya Kumar,Finance,Senior Executive,10-09-2026,Present,None,9,Rahul Kumar,priya.kumar200@company.com,9486812987,Training
+EMP201,Kiran Menon,IT,Assistant Manager,01-01-2026,Present,None,8,Deepak Nair,kiran.menon201@company.com,9620502572,Client Meeting
+EMP202,Pooja Raj,Marketing,Manager,03-10-2026,WFH,None,8,Suresh Babu,pooja.raj202@company.com,9782114157,Work From Home
+EMP203,Varun Menon,Marketing,Analyst,20-08-2026,Present,None,9,Suresh Babu,varun.menon203@company.com,9428814751,Training
+EMP204,Nisha Menon,Finance,Assistant Manager,23-06-2026,Present,None,10,Rahul Kumar,nisha.menon204@company.com,9303341064,Client Meeting
+EMP205,Sneha Raj,Sales,Team Lead,03-11-2026,Present,None,10,Anitha Raj,sneha.raj205@company.com,9630912659,Completed Tasks
+EMP206,Deepak Patel,Sales,Manager,02-09-2026,Present,None,10,Anitha Raj,deepak.patel206@company.com,9898399031,Completed Tasks
+EMP207,Arun Menon,Sales,Executive,18-10-2026,Leave,Casual Leave,0,Anitha Raj,arun.menon207@company.com,9247605674,Medical Leave
+EMP208,Mohan Sharma,Operations,Team Lead,18-07-2026,Present,None,9,Kavitha Devi,mohan.sharma208@company.com,9095430985,Training
+EMP209,Ajay Singh,Sales,Manager,19-02-2026,Present,None,9,Anitha Raj,ajay.singh209@company.com,9339153358,On Time
+EMP210,Kiran Reddy,HR,Executive,07-04-2026,Present,None,8,Priya Sharma,kiran.reddy210@company.com,9847482536,Completed Tasks
+EMP211,Kavitha Reddy,HR,Senior Executive,15-05-2026,Absent,Casual Leave,0,Priya Sharma,kavitha.reddy211@company.com,9259953869,Absent
+EMP212,Vijay Kumar,IT,Team Lead,13-06-2026,Present,None,9,Deepak Nair,vijay.kumar212@company.com,9064620842,On Time
+EMP213,Priya Sharma,IT,Assistant Manager,28-07-2026,Present,None,8,Deepak Nair,priya.sharma213@company.com,9747573378,Regular Shift
+EMP214,Pooja Sharma,IT,Assistant Manager,27-11-2026,Present,None,8,Deepak Nair,pooja.sharma214@company.com,9667922436,Client Meeting
+EMP215,Meena Raj,Customer Support,Executive,21-05-2026,Present,None,8,Arjun Menon,meena.raj215@company.com,9775876972,Regular Shift
+EMP216,Sneha Menon,Operations,Senior Executive,07-09-2026,WFH,None,8,Kavitha Devi,sneha.menon216@company.com,9093137465,Work From Home
+EMP217,Nisha Reddy,HR,Manager,30-09-2026,Present,None,8,Priya Sharma,nisha.reddy217@company.com,9724023967,Training
+EMP218,Rahul Kumar,Customer Support,Team Lead,07-01-2026,Present,None,8,Arjun Menon,rahul.kumar218@company.com,9136145833,Regular Shift
+EMP219,Arun Iyer,Customer Support,Analyst,07-10-2026,Present,None,10,Arjun Menon,arun.iyer219@company.com,9019686602,Completed Tasks
+EMP220,Kavitha Singh,HR,Manager,04-02-2026,Present,None,8,Priya Sharma,kavitha.singh220@company.com,9535550571,On Time
+EMP221,Varun Raj,HR,Senior Executive,19-10-2026,Present,None,10,Priya Sharma,varun.raj221@company.com,9972752173,On Time
+EMP222,Ajay Patel,IT,Analyst,23-10-2026,Present,None,10,Deepak Nair,ajay.patel222@company.com,9708946134,Regular Shift
+EMP223,Priya Singh,Customer Support,Team Lead,08-01-2026,Present,None,8,Arjun Menon,priya.singh223@company.com,9330970807,Regular Shift
+EMP224,Meena Singh,IT,Assistant Manager,26-07-2026,Present,None,10,Deepak Nair,meena.singh224@company.com,9640739052,On Time
+EMP225,Suresh Patel,Marketing,Manager,05-04-2026,Present,None,9,Suresh Babu,suresh.patel225@company.com,9330798095,On Time
+EMP226,Priya Menon,Operations,Executive,08-01-2026,Present,None,10,Kavitha Devi,priya.menon226@company.com,9846732093,On Time
+EMP227,Kiran Nair,Customer Support,Executive,28-09-2026,Present,None,8,Arjun Menon,kiran.nair227@company.com,9085146540,On Time
+EMP228,Sneha Sharma,Operations,Senior Executive,10-09-2026,Absent,Casual Leave,0,Kavitha Devi,sneha.sharma228@company.com,9703871948,Absent
+EMP229,Anitha Kumar,IT,Analyst,25-08-2026,Present,None,8,Deepak Nair,anitha.kumar229@company.com,9055218291,Completed Tasks
+EMP230,Varun Menon,IT,Analyst,12-12-2026,Present,None,10,Deepak Nair,varun.menon230@company.com,9457642947,On Time
+EMP231,Suresh Patel,Marketing,Executive,28-08-2026,Present,None,8,Suresh Babu,suresh.patel231@company.com,9575241973,Regular Shift
+EMP232,Harish Das,IT,Assistant Manager,15-01-2026,Leave,Loss of Pay,0,Deepak Nair,harish.das232@company.com,9708598851,Medical Leave
+EMP233,Kavitha Nair,Sales,Executive,12-01-2026,Leave,Casual Leave,0,Anitha Raj,kavitha.nair233@company.com,9452132905,Family Function
+EMP234,Vijay Nair,IT,Assistant Manager,01-04-2026,Present,None,10,Deepak Nair,vijay.nair234@company.com,9025759743,Regular Shift
+EMP235,Divya Patel,Sales,Executive,08-07-2026,Present,None,9,Anitha Raj,divya.patel235@company.com,9009233437,Training
+EMP236,Ajay Patel,Sales,Team Lead,19-06-2026,Present,None,9,Anitha Raj,ajay.patel236@company.com,9089441101,Training
+EMP237,Suresh Iyer,Customer Support,Team Lead,28-10-2026,Present,None,10,Arjun Menon,suresh.iyer237@company.com,9515724029,Regular Shift
+EMP238,Pooja Patel,Customer Support,Team Lead,19-03-2026,Present,None,10,Arjun Menon,pooja.patel238@company.com,9662788505,Completed Tasks
+EMP239,Pooja Sharma,Sales,Manager,19-06-2026,Present,None,8,Anitha Raj,pooja.sharma239@company.com,9635566299,Regular Shift
+EMP240,Ramesh Iyer,Marketing,Manager,10-05-2026,WFH,None,8,Suresh Babu,ramesh.iyer240@company.com,9574840014,Work From Home
+EMP241,Rahul Patel,IT,Analyst,28-01-2026,Present,None,9,Deepak Nair,rahul.patel241@company.com,9887441888,Training
+EMP242,Harish Das,Finance,Senior Executive,24-01-2026,Present,None,9,Rahul Kumar,harish.das242@company.com,9123156728,Client Meeting
+EMP243,Kavitha Kumar,Finance,Senior Executive,08-01-2026,Present,None,8,Rahul Kumar,kavitha.kumar243@company.com,9986822851,Regular Shift
+EMP244,Deepak Das,IT,Team Lead,10-01-2026,Present,None,8,Deepak Nair,deepak.das244@company.com,9500480855,Client Meeting
+EMP245,Ramesh Singh,HR,Manager,12-05-2026,Present,None,9,Priya Sharma,ramesh.singh245@company.com,9400245013,Completed Tasks
+EMP246,Harish Reddy,HR,Executive,11-10-2026,Present,None,10,Priya Sharma,harish.reddy246@company.com,9139430014,Training
+EMP247,Pooja Iyer,Marketing,Executive,25-05-2026,Present,None,8,Suresh Babu,pooja.iyer247@company.com,9497587773,Client Meeting
+EMP248,Rahul Patel,Marketing,Manager,26-01-2026,Present,None,9,Suresh Babu,rahul.patel248@company.com,9229075511,Client Meeting
+EMP249,Varun Patel,Operations,Executive,01-10-2026,Absent,Sick Leave,0,Kavitha Devi,varun.patel249@company.com,9594673603,Absent
+EMP250,Mohan Menon,IT,Assistant Manager,04-07-2026,Present,None,10,Deepak Nair,mohan.menon250@company.com,9484083635,On Time
+EMP251,Varun Iyer,HR,Manager,03-06-2026,WFH,None,8,Priya Sharma,varun.iyer251@company.com,9677521544,Work From Home
+EMP252,Pooja Das,Finance,Senior Executive,28-07-2026,WFH,None,8,Rahul Kumar,pooja.das252@company.com,9299623541,Work From Home
+EMP253,Lakshmi Das,Sales,Executive,14-01-2026,Present,None,10,Anitha Raj,lakshmi.das253@company.com,9627844433,Client Meeting
+EMP254,Vijay Singh,HR,Executive,31-05-2026,Leave,Loss of Pay,0,Priya Sharma,vijay.singh254@company.com,9802812920,Approved Leave
+EMP255,Meena Patel,HR,Manager,30-12-2026,Present,None,10,Priya Sharma,meena.patel255@company.com,9555328650,Client Meeting
+EMP256,Nisha Das,Customer Support,Analyst,03-05-2026,Present,None,9,Arjun Menon,nisha.das256@company.com,9579938672,On Time
+EMP257,Kavitha Das,Customer Support,Analyst,08-10-2026,Absent,Casual Leave,0,Arjun Menon,kavitha.das257@company.com,9892857795,Absent
+EMP258,Kiran Das,Marketing,Manager,06-10-2026,WFH,None,8,Suresh Babu,kiran.das258@company.com,9237653600,Work From Home
+EMP259,Meena Patel,Finance,Analyst,22-10-2026,Present,None,9,Rahul Kumar,meena.patel259@company.com,9130989376,Client Meeting
+EMP260,Kiran Kumar,Marketing,Analyst,13-04-2026,Absent,Casual Leave,0,Suresh Babu,kiran.kumar260@company.com,9302439000,Absent
+EMP261,Nisha Kumar,HR,Manager,07-06-2026,Present,None,9,Priya Sharma,nisha.kumar261@company.com,9693989485,Regular Shift
+EMP262,Priya Singh,Marketing,Analyst,08-03-2026,Present,None,8,Suresh Babu,priya.singh262@company.com,9184117531,Client Meeting
+EMP263,Mohan Reddy,HR,Manager,07-08-2026,Present,None,10,Priya Sharma,mohan.reddy263@company.com,9366176320,Regular Shift
+EMP264,Sneha Singh,HR,Senior Executive,17-07-2026,Present,None,9,Priya Sharma,sneha.singh264@company.com,9533020576,Completed Tasks
+EMP265,Pooja Das,Operations,Team Lead,22-11-2026,Present,None,10,Kavitha Devi,pooja.das265@company.com,9160574994,Regular Shift
+EMP266,Nisha Sharma,Marketing,Analyst,11-06-2026,Present,None,8,Suresh Babu,nisha.sharma266@company.com,9793835164,Training
+EMP267,Kiran Nair,Finance,Senior Executive,20-10-2026,Present,None,8,Rahul Kumar,kiran.nair267@company.com,9452958365,Completed Tasks
+EMP268,Ramesh Patel,Sales,Executive,07-01-2026,Half Day,None,4,Anitha Raj,ramesh.patel268@company.com,9430544113,Half Day
+EMP269,Harish Patel,Marketing,Executive,26-03-2026,Present,None,8,Suresh Babu,harish.patel269@company.com,9773979974,On Time
+EMP270,Pooja Iyer,Marketing,Manager,22-01-2026,Present,None,10,Suresh Babu,pooja.iyer270@company.com,9628933578,Completed Tasks
+EMP271,Harish Das,IT,Analyst,28-05-2026,Present,None,9,Deepak Nair,harish.das271@company.com,9869189485,Regular Shift
+EMP272,Kavitha Iyer,Finance,Analyst,03-10-2026,Present,None,9,Rahul Kumar,kavitha.iyer272@company.com,9013310851,Training
+EMP273,Kiran Iyer,Marketing,Analyst,29-12-2026,Present,None,8,Suresh Babu,kiran.iyer273@company.com,9221864393,Regular Shift
+EMP274,Anitha Reddy,HR,Senior Executive,22-04-2026,Present,None,9,Priya Sharma,anitha.reddy274@company.com,9549585385,Client Meeting
+EMP275,Sneha Singh,Operations,Team Lead,18-10-2026,Present,None,9,Kavitha Devi,sneha.singh275@company.com,9238457863,Regular Shift
+EMP276,Mohan Sharma,Finance,Assistant Manager,30-05-2026,Present,None,9,Rahul Kumar,mohan.sharma276@company.com,9786044644,Completed Tasks
+EMP277,Harish Singh,Sales,Team Lead,26-11-2026,Present,None,9,Anitha Raj,harish.singh277@company.com,9107351502,Training
+EMP278,Lakshmi Patel,Operations,Senior Executive,23-10-2026,Present,None,9,Kavitha Devi,lakshmi.patel278@company.com,9203161817,Regular Shift
+EMP279,Sneha Menon,Customer Support,Executive,14-06-2026,Absent,Sick Leave,0,Arjun Menon,sneha.menon279@company.com,9666932678,Absent
+EMP280,Lakshmi Sharma,Marketing,Manager,30-06-2026,Present,None,9,Suresh Babu,lakshmi.sharma280@company.com,9487782980,Regular Shift
+EMP281,Harish Singh,Finance,Senior Executive,15-05-2026,Present,None,10,Rahul Kumar,harish.singh281@company.com,9642477965,Completed Tasks
+EMP282,Divya Raj,IT,Analyst,21-09-2026,Present,None,9,Deepak Nair,divya.raj282@company.com,9300491007,Regular Shift
+EMP283,Nisha Nair,Marketing,Analyst,20-09-2026,Leave,Casual Leave,0,Suresh Babu,nisha.nair283@company.com,9170546886,Personal Leave
+EMP284,Mohan Das,Marketing,Manager,27-09-2026,Present,None,9,Suresh Babu,mohan.das284@company.com,9906883539,Client Meeting
+EMP285,Arun Singh,Sales,Manager,17-07-2026,Present,None,9,Anitha Raj,arun.singh285@company.com,9881996343,Training
+EMP286,Rahul Das,Customer Support,Team Lead,28-06-2026,Present,None,8,Arjun Menon,rahul.das286@company.com,9525211514,Regular Shift
+EMP287,Kavitha Menon,Marketing,Manager,12-06-2026,Present,None,10,Suresh Babu,kavitha.menon287@company.com,9705465470,Completed Tasks
+EMP288,Pooja Raj,Operations,Team Lead,03-08-2026,Present,None,10,Kavitha Devi,pooja.raj288@company.com,9043262146,Client Meeting
+EMP289,Nisha Iyer,HR,Manager,10-07-2026,Present,None,9,Priya Sharma,nisha.iyer289@company.com,9609028180,Completed Tasks
+EMP290,Pooja Sharma,Sales,Executive,21-07-2026,Present,None,9,Anitha Raj,pooja.sharma290@company.com,9224089939,Client Meeting
+EMP291,Ajay Singh,Marketing,Manager,28-03-2026,Present,None,8,Suresh Babu,ajay.singh291@company.com,9067625191,Completed Tasks
+EMP292,Arun Das,HR,Manager,12-05-2026,Present,None,10,Priya Sharma,arun.das292@company.com,9717996959,Client Meeting
+EMP293,Varun Raj,Sales,Manager,11-08-2026,Present,None,8,Anitha Raj,varun.raj293@company.com,9980599756,Regular Shift
+EMP294,Ramesh Patel,Finance,Senior Executive,29-01-2026,Present,None,9,Rahul Kumar,ramesh.patel294@company.com,9402578410,Completed Tasks
+EMP295,Sneha Raj,HR,Manager,30-10-2026,Present,None,8,Priya Sharma,sneha.raj295@company.com,9143142170,On Time
+EMP296,Harish Kumar,Operations,Executive,13-06-2026,Present,None,8,Kavitha Devi,harish.kumar296@company.com,9798378641,Client Meeting
+EMP297,Kavitha Reddy,Customer Support,Executive,29-11-2026,Present,None,10,Arjun Menon,kavitha.reddy297@company.com,9526580459,Training
+EMP298,Kiran Das,HR,Executive,11-10-2026,Present,None,10,Priya Sharma,kiran.das298@company.com,9802768447,Completed Tasks
+EMP299,Divya Sharma,Marketing,Analyst,31-01-2026,Present,None,9,Suresh Babu,divya.sharma299@company.com,9904141202,Training
+EMP300,Pooja Nair,Finance,Analyst,24-11-2026,Leave,Casual Leave,0,Rahul Kumar,pooja.nair300@company.com,9309573179,Medical Leave
+EMP301,Lakshmi Menon,Marketing,Manager,07-10-2026,Present,None,10,Suresh Babu,lakshmi.menon301@company.com,9538716134,Training
+EMP302,Pooja Menon,Finance,Senior Executive,25-08-2026,Half Day,None,4,Rahul Kumar,pooja.menon302@company.com,9750294181,Half Day
+EMP303,Meena Reddy,Marketing,Analyst,11-07-2026,Present,None,10,Suresh Babu,meena.reddy303@company.com,9592218916,Completed Tasks
+EMP304,Harish Sharma,HR,Executive,16-01-2026,Present,None,8,Priya Sharma,harish.sharma304@company.com,9901339600,Completed Tasks
+EMP305,Anitha Nair,Operations,Senior Executive,09-05-2026,Present,None,8,Kavitha Devi,anitha.nair305@company.com,9443040273,Training
+EMP306,Priya Reddy,Operations,Executive,12-10-2026,Present,None,8,Kavitha Devi,priya.reddy306@company.com,9892170465,Training
+EMP307,Varun Singh,Operations,Team Lead,14-08-2026,Present,None,8,Kavitha Devi,varun.singh307@company.com,9616685090,Regular Shift
+EMP308,Vijay Nair,Operations,Team Lead,10-07-2026,Half Day,None,4,Kavitha Devi,vijay.nair308@company.com,9203419071,Half Day
+EMP309,Vijay Iyer,HR,Executive,09-08-2026,Absent,Sick Leave,0,Priya Sharma,vijay.iyer309@company.com,9389384315,Absent
+EMP310,Meena Iyer,Finance,Senior Executive,17-04-2026,Present,None,9,Rahul Kumar,meena.iyer310@company.com,9803595018,Training
+EMP311,Divya Menon,IT,Analyst,18-08-2026,Present,None,8,Deepak Nair,divya.menon311@company.com,9973327255,Regular Shift
+EMP312,Priya Menon,HR,Senior Executive,13-08-2026,Present,None,8,Priya Sharma,priya.menon312@company.com,9256292551,Regular Shift
+EMP313,Anitha Kumar,HR,Manager,11-04-2026,Present,None,10,Priya Sharma,anitha.kumar313@company.com,9976382915,Completed Tasks
+EMP314,Deepak Sharma,IT,Team Lead,08-01-2026,Present,None,8,Deepak Nair,deepak.sharma314@company.com,9637586678,Client Meeting
+EMP315,Anitha Nair,IT,Analyst,30-10-2026,Leave,Loss of Pay,0,Deepak Nair,anitha.nair315@company.com,9355745348,Approved Leave
+EMP316,Nisha Nair,HR,Executive,22-10-2026,Present,None,10,Priya Sharma,nisha.nair316@company.com,9774708873,Client Meeting
+EMP317,Harish Kumar,Customer Support,Executive,10-12-2026,WFH,None,8,Arjun Menon,harish.kumar317@company.com,9178871230,Work From Home
+EMP318,Mohan Reddy,Customer Support,Analyst,25-02-2026,Present,None,10,Arjun Menon,mohan.reddy318@company.com,9207391260,On Time
+EMP319,Deepak Raj,Customer Support,Team Lead,20-10-2026,Present,None,10,Arjun Menon,deepak.raj319@company.com,9043967617,On Time
+EMP320,Vijay Das,Customer Support,Team Lead,17-08-2026,Present,None,9,Arjun Menon,vijay.das320@company.com,9692312549,Regular Shift
+EMP321,Arun Sharma,HR,Manager,07-02-2026,Present,None,10,Priya Sharma,arun.sharma321@company.com,9928303103,On Time
+EMP322,Mohan Nair,Operations,Team Lead,09-06-2026,Half Day,None,4,Kavitha Devi,mohan.nair322@company.com,9903704269,Half Day
+EMP323,Kiran Patel,Operations,Team Lead,20-08-2026,Absent,Sick Leave,0,Kavitha Devi,kiran.patel323@company.com,9181992838,Absent
+EMP324,Arun Das,Sales,Team Lead,15-09-2026,Present,None,8,Anitha Raj,arun.das324@company.com,9793902392,Training
+EMP325,Nisha Sharma,Operations,Senior Executive,06-06-2026,Present,None,8,Kavitha Devi,nisha.sharma325@company.com,9234282043,Training
+EMP326,Vijay Sharma,Finance,Senior Executive,20-11-2026,Present,None,8,Rahul Kumar,vijay.sharma326@company.com,9503069814,Regular Shift
+EMP327,Vijay Patel,Marketing,Executive,02-12-2026,Present,None,10,Suresh Babu,vijay.patel327@company.com,9735915107,Regular Shift
+EMP328,Deepak Menon,Operations,Senior Executive,09-11-2026,WFH,None,8,Kavitha Devi,deepak.menon328@company.com,9764342510,Work From Home
+EMP329,Deepak Singh,Operations,Senior Executive,30-01-2026,Present,None,10,Kavitha Devi,deepak.singh329@company.com,9275608472,Client Meeting
+EMP330,Lakshmi Patel,Finance,Analyst,07-05-2026,Present,None,9,Rahul Kumar,lakshmi.patel330@company.com,9510876952,Training
+EMP331,Pooja Kumar,Operations,Team Lead,22-01-2026,WFH,None,8,Kavitha Devi,pooja.kumar331@company.com,9223659103,Work From Home
+EMP332,Nisha Singh,Marketing,Analyst,24-06-2026,Leave,Sick Leave,0,Suresh Babu,nisha.singh332@company.com,9220190847,Family Function
+EMP333,Pooja Das,Customer Support,Executive,18-01-2026,Present,None,10,Arjun Menon,pooja.das333@company.com,9723512437,Regular Shift
+EMP334,Vijay Menon,IT,Team Lead,30-06-2026,Half Day,None,4,Deepak Nair,vijay.menon334@company.com,9942239095,Half Day
+EMP335,Priya Sharma,Customer Support,Analyst,13-08-2026,Present,None,10,Arjun Menon,priya.sharma335@company.com,9566901798,On Time
+EMP336,Ajay Menon,HR,Senior Executive,16-03-2026,Present,None,10,Priya Sharma,ajay.menon336@company.com,9668036241,Completed Tasks
+EMP337,Pooja Iyer,Marketing,Manager,07-06-2026,Present,None,8,Suresh Babu,pooja.iyer337@company.com,9216024029,Regular Shift
+EMP338,Varun Nair,IT,Assistant Manager,16-01-2026,Present,None,8,Deepak Nair,varun.nair338@company.com,9297347901,On Time
+EMP339,Pooja Patel,HR,Manager,02-01-2026,Leave,Loss of Pay,0,Priya Sharma,pooja.patel339@company.com,9240342169,Personal Leave
+EMP340,Deepak Singh,Customer Support,Team Lead,24-06-2026,Present,None,8,Arjun Menon,deepak.singh340@company.com,9147438091,Training
+EMP341,Ajay Iyer,Finance,Assistant Manager,05-02-2026,Present,None,10,Rahul Kumar,ajay.iyer341@company.com,9565331262,Completed Tasks
+EMP342,Mohan Iyer,Marketing,Manager,14-12-2026,Present,None,10,Suresh Babu,mohan.iyer342@company.com,9952482794,Regular Shift
+EMP343,Deepak Sharma,HR,Executive,11-01-2026,Present,None,8,Priya Sharma,deepak.sharma343@company.com,9809815625,Regular Shift
+EMP344,Ajay Das,IT,Assistant Manager,05-09-2026,Present,None,9,Deepak Nair,ajay.das344@company.com,9301981714,On Time
+EMP345,Ajay Reddy,Operations,Senior Executive,24-06-2026,WFH,None,8,Kavitha Devi,ajay.reddy345@company.com,9938300729,Work From Home
+EMP346,Divya Kumar,Sales,Team Lead,08-12-2026,Present,None,10,Anitha Raj,divya.kumar346@company.com,9673519360,Training
+EMP347,Pooja Kumar,Sales,Executive,07-04-2026,Absent,Sick Leave,0,Anitha Raj,pooja.kumar347@company.com,9326914724,Absent
+EMP348,Nisha Iyer,Marketing,Analyst,12-02-2026,Present,None,8,Suresh Babu,nisha.iyer348@company.com,9770736902,Regular Shift
+EMP349,Rahul Kumar,Finance,Analyst,07-02-2026,Present,None,9,Rahul Kumar,rahul.kumar349@company.com,9619141697,Client Meeting
+EMP350,Vijay Sharma,Marketing,Analyst,03-08-2026,Present,None,10,Suresh Babu,vijay.sharma350@company.com,9281468100,Regular Shift
+EMP351,Anitha Reddy,HR,Manager,16-06-2026,Absent,Sick Leave,0,Priya Sharma,anitha.reddy351@company.com,9525632846,Absent
+EMP352,Deepak Singh,Marketing,Analyst,28-06-2026,Present,None,9,Suresh Babu,deepak.singh352@company.com,9518059768,Training
+EMP353,Divya Nair,IT,Analyst,24-11-2026,WFH,None,8,Deepak Nair,divya.nair353@company.com,9047960110,Work From Home
+EMP354,Harish Menon,HR,Executive,26-07-2026,Present,None,8,Priya Sharma,harish.menon354@company.com,9173112561,Training
+EMP355,Priya Patel,Sales,Manager,01-08-2026,Present,None,9,Anitha Raj,priya.patel355@company.com,9886214042,Training
+EMP356,Nisha Singh,HR,Manager,18-07-2026,Present,None,9,Priya Sharma,nisha.singh356@company.com,9953343930,On Time
+EMP357,Arun Iyer,Customer Support,Analyst,28-06-2026,Leave,Sick Leave,0,Arjun Menon,arun.iyer357@company.com,9405027612,Family Function
+EMP358,Suresh Raj,Sales,Executive,11-08-2026,Present,None,9,Anitha Raj,suresh.raj358@company.com,9027212577,Completed Tasks
+EMP359,Lakshmi Kumar,HR,Manager,14-07-2026,Leave,Earned Leave,0,Priya Sharma,lakshmi.kumar359@company.com,9598266370,Personal Leave
+EMP360,Arun Raj,Marketing,Manager,01-02-2026,Present,None,8,Suresh Babu,arun.raj360@company.com,9516503361,Regular Shift
+EMP361,Pooja Sharma,Customer Support,Team Lead,07-03-2026,Present,None,9,Arjun Menon,pooja.sharma361@company.com,9050092355,Training
+EMP362,Vijay Reddy,Marketing,Analyst,19-09-2026,Present,None,10,Suresh Babu,vijay.reddy362@company.com,9030956921,Training
+EMP363,Priya Singh,Operations,Senior Executive,30-12-2026,Present,None,8,Kavitha Devi,priya.singh363@company.com,9772673439,Completed Tasks
+EMP364,Kiran Iyer,Operations,Senior Executive,03-02-2026,Present,None,9,Kavitha Devi,kiran.iyer364@company.com,9212873511,Regular Shift
+EMP365,Pooja Reddy,Sales,Manager,15-05-2026,Present,None,9,Anitha Raj,pooja.reddy365@company.com,9828208531,On Time
+EMP366,Kiran Reddy,HR,Manager,28-04-2026,Present,None,8,Priya Sharma,kiran.reddy366@company.com,9593453562,On Time
+EMP367,Kiran Raj,Finance,Analyst,10-12-2026,Present,None,10,Rahul Kumar,kiran.raj367@company.com,9289306098,Client Meeting
+EMP368,Mohan Reddy,Operations,Team Lead,02-11-2026,Present,None,9,Kavitha Devi,mohan.reddy368@company.com,9565567250,On Time
+EMP369,Pooja Sharma,Marketing,Manager,08-12-2026,Present,None,10,Suresh Babu,pooja.sharma369@company.com,9367074727,Client Meeting
+EMP370,Nisha Sharma,Finance,Assistant Manager,10-04-2026,Present,None,10,Rahul Kumar,nisha.sharma370@company.com,9153972482,Client Meeting
+EMP371,Lakshmi Singh,HR,Senior Executive,11-01-2026,Absent,Sick Leave,0,Priya Sharma,lakshmi.singh371@company.com,9815398282,Absent
+EMP372,Kavitha Patel,IT,Team Lead,07-04-2026,Present,None,10,Deepak Nair,kavitha.patel372@company.com,9790674239,Client Meeting
+EMP373,Vijay Menon,HR,Senior Executive,01-03-2026,Present,None,10,Priya Sharma,vijay.menon373@company.com,9301801332,On Time
+EMP374,Pooja Kumar,Marketing,Executive,23-09-2026,Present,None,9,Suresh Babu,pooja.kumar374@company.com,9428978864,Regular Shift
+EMP375,Priya Menon,Sales,Executive,15-11-2026,Present,None,10,Anitha Raj,priya.menon375@company.com,9886205609,Training
+EMP376,Pooja Sharma,HR,Manager,05-11-2026,Present,None,9,Priya Sharma,pooja.sharma376@company.com,9489771867,Training
+EMP377,Kavitha Kumar,Finance,Assistant Manager,27-06-2026,Present,None,10,Rahul Kumar,kavitha.kumar377@company.com,9457698132,Completed Tasks
+EMP378,Suresh Menon,Operations,Senior Executive,02-08-2026,Present,None,10,Kavitha Devi,suresh.menon378@company.com,9815182336,Regular Shift
+EMP379,Ajay Singh,IT,Team Lead,16-08-2026,Present,None,8,Deepak Nair,ajay.singh379@company.com,9754792623,On Time
+EMP380,Anitha Nair,Operations,Senior Executive,19-12-2026,Leave,Loss of Pay,0,Kavitha Devi,anitha.nair380@company.com,9338820460,Family Function
+EMP381,Kavitha Nair,Sales,Executive,09-03-2026,Present,None,9,Anitha Raj,kavitha.nair381@company.com,9581073410,Training
+EMP382,Priya Iyer,Finance,Analyst,24-08-2026,Present,None,9,Rahul Kumar,priya.iyer382@company.com,9784750916,Completed Tasks
+EMP383,Anitha Raj,IT,Analyst,20-12-2026,Present,None,10,Deepak Nair,anitha.raj383@company.com,9365686543,Client Meeting
+EMP384,Suresh Reddy,HR,Senior Executive,07-02-2026,Present,None,10,Priya Sharma,suresh.reddy384@company.com,9697788489,Completed Tasks
+EMP385,Divya Reddy,Finance,Analyst,13-03-2026,Present,None,10,Rahul Kumar,divya.reddy385@company.com,9263229367,Completed Tasks
+EMP386,Ramesh Raj,HR,Executive,14-04-2026,Present,None,9,Priya Sharma,ramesh.raj386@company.com,9090918808,Client Meeting
+EMP387,Sneha Das,Operations,Executive,22-04-2026,Absent,Casual Leave,0,Kavitha Devi,sneha.das387@company.com,9732261642,Absent
+EMP388,Vijay Menon,Finance,Senior Executive,05-08-2026,Leave,Earned Leave,0,Rahul Kumar,vijay.menon388@company.com,9537815132,Approved Leave
+EMP389,Varun Menon,HR,Manager,24-08-2026,Present,None,9,Priya Sharma,varun.menon389@company.com,9211807673,Regular Shift
+EMP390,Ramesh Menon,IT,Analyst,10-01-2026,Present,None,10,Deepak Nair,ramesh.menon390@company.com,9328168245,Completed Tasks
+EMP391,Lakshmi Singh,Finance,Assistant Manager,10-10-2026,Present,None,9,Rahul Kumar,lakshmi.singh391@company.com,9940994008,Client Meeting
+EMP392,Suresh Raj,Sales,Manager,06-09-2026,Present,None,8,Anitha Raj,suresh.raj392@company.com,9550286975,Training
+EMP393,Nisha Sharma,Marketing,Manager,21-10-2026,Present,None,8,Suresh Babu,nisha.sharma393@company.com,9612725514,Training
+EMP394,Meena Raj,Sales,Team Lead,09-12-2026,WFH,None,8,Anitha Raj,meena.raj394@company.com,9802013559,Work From Home
+EMP395,Suresh Iyer,Finance,Senior Executive,07-08-2026,Present,None,10,Rahul Kumar,suresh.iyer395@company.com,9059417732,Training
+EMP396,Rahul Singh,Marketing,Analyst,09-12-2026,Absent,Casual Leave,0,Suresh Babu,rahul.singh396@company.com,9676488158,Absent
+EMP397,Anitha Nair,Sales,Manager,31-10-2026,Present,None,8,Anitha Raj,anitha.nair397@company.com,9174690254,Client Meeting
+EMP398,Vijay Kumar,Finance,Assistant Manager,31-03-2026,Present,None,8,Rahul Kumar,vijay.kumar398@company.com,9044731157,Completed Tasks
+EMP399,Mohan Raj,Operations,Senior Executive,22-07-2026,Present,None,9,Kavitha Devi,mohan.raj399@company.com,9554485235,Completed Tasks
+EMP400,Pooja Patel,Finance,Assistant Manager,29-01-2026,Present,None,10,Rahul Kumar,pooja.patel400@company.com,9405043276,On Time
+EMP401,Varun Singh,HR,Senior Executive,20-12-2026,Present,None,9,Priya Sharma,varun.singh401@company.com,9994274854,Completed Tasks
+EMP402,Mohan Raj,Marketing,Executive,18-11-2026,Present,None,9,Suresh Babu,mohan.raj402@company.com,9526121741,Completed Tasks
+EMP403,Lakshmi Menon,HR,Senior Executive,15-06-2026,WFH,None,8,Priya Sharma,lakshmi.menon403@company.com,9577528693,Work From Home
+EMP404,Harish Reddy,HR,Manager,22-12-2026,Present,None,10,Priya Sharma,harish.reddy404@company.com,9905906316,Regular Shift
+EMP405,Vijay Singh,Operations,Executive,22-11-2026,Present,None,10,Kavitha Devi,vijay.singh405@company.com,9638181486,Training
+EMP406,Harish Sharma,Marketing,Analyst,13-12-2026,Present,None,10,Suresh Babu,harish.sharma406@company.com,9859544507,Training
+EMP407,Meena Raj,IT,Assistant Manager,26-01-2026,Present,None,9,Deepak Nair,meena.raj407@company.com,9084783887,On Time
+EMP408,Meena Patel,IT,Team Lead,21-06-2026,Present,None,8,Deepak Nair,meena.patel408@company.com,9174149833,Client Meeting
+EMP409,Ramesh Iyer,Operations,Team Lead,09-12-2026,Absent,Sick Leave,0,Kavitha Devi,ramesh.iyer409@company.com,9101357180,Absent
+EMP410,Meena Das,Operations,Executive,08-10-2026,Present,None,9,Kavitha Devi,meena.das410@company.com,9790995197,Client Meeting
+EMP411,Deepak Kumar,Marketing,Analyst,19-09-2026,Leave,Casual Leave,0,Suresh Babu,deepak.kumar411@company.com,9785402600,Personal Leave
+EMP412,Suresh Sharma,Finance,Assistant Manager,04-04-2026,Present,None,10,Rahul Kumar,suresh.sharma412@company.com,9314246635,On Time
+EMP413,Rahul Patel,Marketing,Manager,20-04-2026,Present,None,9,Suresh Babu,rahul.patel413@company.com,9563961324,Regular Shift
+EMP414,Priya Menon,IT,Analyst,03-08-2026,Present,None,10,Deepak Nair,priya.menon414@company.com,9383215648,Completed Tasks
+EMP415,Varun Iyer,Marketing,Executive,24-08-2026,Present,None,8,Suresh Babu,varun.iyer415@company.com,9586893034,Training
+EMP416,Sneha Kumar,Operations,Executive,31-10-2026,Present,None,8,Kavitha Devi,sneha.kumar416@company.com,9240538719,Training
+EMP417,Meena Das,HR,Executive,22-06-2026,Present,None,8,Priya Sharma,meena.das417@company.com,9787313023,Regular Shift
+EMP418,Divya Kumar,Finance,Assistant Manager,19-07-2026,Present,None,10,Rahul Kumar,divya.kumar418@company.com,9400157037,Completed Tasks
+EMP419,Meena Nair,Operations,Executive,05-09-2026,Present,None,8,Kavitha Devi,meena.nair419@company.com,9509189956,Client Meeting
+EMP420,Arun Menon,Customer Support,Team Lead,10-08-2026,Present,None,10,Arjun Menon,arun.menon420@company.com,9786736931,Completed Tasks
+EMP421,Priya Sharma,Customer Support,Team Lead,08-04-2026,Present,None,10,Arjun Menon,priya.sharma421@company.com,9843989692,Regular Shift
+EMP422,Ramesh Singh,Sales,Executive,01-10-2026,Present,None,9,Anitha Raj,ramesh.singh422@company.com,9253145709,Completed Tasks
+EMP423,Deepak Patel,Operations,Team Lead,03-07-2026,Present,None,8,Kavitha Devi,deepak.patel423@company.com,9236874240,Training
+EMP424,Mohan Sharma,IT,Analyst,15-09-2026,Leave,Sick Leave,0,Deepak Nair,mohan.sharma424@company.com,9955901835,Approved Leave
+EMP425,Harish Patel,Marketing,Manager,08-11-2026,Present,None,8,Suresh Babu,harish.patel425@company.com,9248147154,On Time
+EMP426,Arun Das,IT,Analyst,02-04-2026,Present,None,8,Deepak Nair,arun.das426@company.com,9434993404,Regular Shift
+EMP427,Pooja Menon,Finance,Senior Executive,13-06-2026,Present,None,9,Rahul Kumar,pooja.menon427@company.com,9500375729,Training
+EMP428,Anitha Singh,Finance,Analyst,29-01-2026,Present,None,10,Rahul Kumar,anitha.singh428@company.com,9906018095,Client Meeting
+EMP429,Priya Das,Customer Support,Analyst,14-08-2026,Absent,Casual Leave,0,Arjun Menon,priya.das429@company.com,9722234748,Absent
+EMP430,Sneha Iyer,Operations,Executive,01-11-2026,Present,None,8,Kavitha Devi,sneha.iyer430@company.com,9075355546,Training
+EMP431,Priya Kumar,HR,Executive,23-01-2026,WFH,None,8,Priya Sharma,priya.kumar431@company.com,9528679273,Work From Home
+EMP432,Vijay Iyer,HR,Executive,30-04-2026,Present,None,10,Priya Sharma,vijay.iyer432@company.com,9588188253,Client Meeting
+EMP433,Meena Sharma,Marketing,Manager,26-07-2026,Present,None,8,Suresh Babu,meena.sharma433@company.com,9904591051,On Time
+EMP434,Kiran Raj,IT,Analyst,03-06-2026,Present,None,9,Deepak Nair,kiran.raj434@company.com,9265305805,Client Meeting
+EMP435,Mohan Iyer,Operations,Senior Executive,22-02-2026,Present,None,8,Kavitha Devi,mohan.iyer435@company.com,9560811695,Client Meeting
+EMP436,Varun Sharma,HR,Senior Executive,18-10-2026,Present,None,8,Priya Sharma,varun.sharma436@company.com,9991479278,Regular Shift
+EMP437,Ramesh Das,IT,Team Lead,29-09-2026,Present,None,8,Deepak Nair,ramesh.das437@company.com,9368436891,Training
+EMP438,Sneha Das,IT,Assistant Manager,30-12-2026,Present,None,9,Deepak Nair,sneha.das438@company.com,9258484153,On Time
+EMP439,Nisha Patel,Customer Support,Analyst,08-02-2026,Present,None,8,Arjun Menon,nisha.patel439@company.com,9509669957,Training
+EMP440,Pooja Kumar,HR,Manager,18-04-2026,Present,None,9,Priya Sharma,pooja.kumar440@company.com,9989471164,Completed Tasks
+EMP441,Deepak Raj,Marketing,Executive,30-05-2026,Leave,Casual Leave,0,Suresh Babu,deepak.raj441@company.com,9760102879,Family Function
+EMP442,Mohan Sharma,Sales,Executive,01-06-2026,Present,None,10,Anitha Raj,mohan.sharma442@company.com,9887576698,Client Meeting
+EMP443,Sneha Nair,Sales,Executive,02-05-2026,Present,None,8,Anitha Raj,sneha.nair443@company.com,9667331677,Training
+EMP444,Harish Reddy,Operations,Executive,28-11-2026,WFH,None,8,Kavitha Devi,harish.reddy444@company.com,9427554788,Work From Home
+EMP445,Meena Das,Customer Support,Analyst,14-03-2026,Present,None,9,Arjun Menon,meena.das445@company.com,9967070086,On Time
+EMP446,Vijay Raj,HR,Manager,12-02-2026,Present,None,8,Priya Sharma,vijay.raj446@company.com,9914314268,Regular Shift
+EMP447,Deepak Raj,Operations,Senior Executive,25-06-2026,Present,None,9,Kavitha Devi,deepak.raj447@company.com,9860324534,Completed Tasks
+EMP448,Varun Raj,Customer Support,Analyst,26-11-2026,Present,None,10,Arjun Menon,varun.raj448@company.com,9625553862,Completed Tasks
+EMP449,Suresh Patel,Finance,Analyst,18-03-2026,Present,None,9,Rahul Kumar,suresh.patel449@company.com,9987922098,On Time
+EMP450,Pooja Sharma,Finance,Assistant Manager,05-01-2026,Present,None,8,Rahul Kumar,pooja.sharma450@company.com,9186469151,Training
+EMP451,Nisha Sharma,Marketing,Executive,27-10-2026,Present,None,8,Suresh Babu,nisha.sharma451@company.com,9953629697,Training
+EMP452,Vijay Das,IT,Assistant Manager,14-02-2026,Present,None,8,Deepak Nair,vijay.das452@company.com,9883474626,Client Meeting
+EMP453,Nisha Nair,Operations,Senior Executive,28-01-2026,Present,None,8,Kavitha Devi,nisha.nair453@company.com,9551904116,Training
+EMP454,Priya Sharma,Finance,Senior Executive,15-09-2026,Present,None,10,Rahul Kumar,priya.sharma454@company.com,9285482416,On Time
+EMP455,Arun Menon,Marketing,Analyst,03-11-2026,Present,None,8,Suresh Babu,arun.menon455@company.com,9510993734,On Time
+EMP456,Varun Kumar,IT,Team Lead,17-05-2026,Absent,Sick Leave,0,Deepak Nair,varun.kumar456@company.com,9573035517,Absent
+EMP457,Vijay Patel,Finance,Analyst,03-07-2026,Present,None,9,Rahul Kumar,vijay.patel457@company.com,9380218544,Completed Tasks
+EMP458,Arun Iyer,Sales,Executive,03-08-2026,Present,None,8,Anitha Raj,arun.iyer458@company.com,9483663041,Regular Shift
+EMP459,Anitha Iyer,IT,Assistant Manager,17-02-2026,Present,None,10,Deepak Nair,anitha.iyer459@company.com,9474168882,Training
+EMP460,Divya Das,Finance,Analyst,30-09-2026,Present,None,9,Rahul Kumar,divya.das460@company.com,9369988892,Client Meeting
+EMP461,Ramesh Menon,Sales,Manager,16-06-2026,Leave,Earned Leave,0,Anitha Raj,ramesh.menon461@company.com,9453559892,Medical Leave
+EMP462,Sneha Nair,Operations,Team Lead,06-02-2026,Leave,Loss of Pay,0,Kavitha Devi,sneha.nair462@company.com,9293779090,Personal Leave
+EMP463,Harish Kumar,Marketing,Analyst,08-12-2026,Present,None,9,Suresh Babu,harish.kumar463@company.com,9971609217,Client Meeting
+EMP464,Ramesh Raj,Operations,Team Lead,05-04-2026,Present,None,10,Kavitha Devi,ramesh.raj464@company.com,9907752546,Client Meeting
+EMP465,Harish Raj,Marketing,Analyst,19-06-2026,Leave,Loss of Pay,0,Suresh Babu,harish.raj465@company.com,9654591415,Family Function
+EMP466,Nisha Das,Sales,Team Lead,25-02-2026,Present,None,9,Anitha Raj,nisha.das466@company.com,9602353688,Regular Shift
+EMP467,Kavitha Patel,Finance,Analyst,07-09-2026,Present,None,8,Rahul Kumar,kavitha.patel467@company.com,9534714595,On Time
+EMP468,Ajay Nair,Sales,Team Lead,14-10-2026,Present,None,10,Anitha Raj,ajay.nair468@company.com,9061134286,Training
+EMP469,Harish Sharma,IT,Team Lead,11-03-2026,Present,None,9,Deepak Nair,harish.sharma469@company.com,9935248605,Training
+EMP470,Lakshmi Das,Marketing,Executive,11-05-2026,Present,None,8,Suresh Babu,lakshmi.das470@company.com,9643323945,Completed Tasks
+EMP471,Priya Kumar,Customer Support,Executive,22-11-2026,Present,None,8,Arjun Menon,priya.kumar471@company.com,9508467755,On Time
+EMP472,Harish Sharma,Finance,Analyst,04-10-2026,Absent,Casual Leave,0,Rahul Kumar,harish.sharma472@company.com,9651362709,Absent
+EMP473,Arun Singh,Finance,Assistant Manager,18-06-2026,Present,None,8,Rahul Kumar,arun.singh473@company.com,9633597174,Regular Shift
+EMP474,Harish Sharma,Operations,Team Lead,15-04-2026,Present,None,10,Kavitha Devi,harish.sharma474@company.com,9079978551,Regular Shift
+EMP475,Rahul Sharma,Customer Support,Executive,02-10-2026,Leave,Earned Leave,0,Arjun Menon,rahul.sharma475@company.com,9377738890,Medical Leave
+EMP476,Kavitha Patel,IT,Assistant Manager,17-02-2026,Present,None,9,Deepak Nair,kavitha.patel476@company.com,9279693854,Training
+EMP477,Sneha Reddy,HR,Senior Executive,26-06-2026,Present,None,8,Priya Sharma,sneha.reddy477@company.com,9586634195,On Time
+EMP478,Mohan Patel,Finance,Senior Executive,14-05-2026,Present,None,8,Rahul Kumar,mohan.patel478@company.com,9375260800,Completed Tasks
+EMP479,Sneha Reddy,HR,Senior Executive,28-03-2026,Half Day,None,4,Priya Sharma,sneha.reddy479@company.com,9753911973,Half Day
+EMP480,Vijay Sharma,Operations,Team Lead,20-08-2026,Present,None,10,Kavitha Devi,vijay.sharma480@company.com,9609154183,On Time
+EMP481,Arun Sharma,Marketing,Manager,13-08-2026,Present,None,9,Suresh Babu,arun.sharma481@company.com,9032292685,On Time
+EMP482,Suresh Singh,IT,Analyst,23-06-2026,Leave,Sick Leave,0,Deepak Nair,suresh.singh482@company.com,9177110729,Family Function
+EMP483,Priya Nair,Sales,Team Lead,21-01-2026,Present,None,8,Anitha Raj,priya.nair483@company.com,9118680698,Client Meeting
+EMP484,Ajay Reddy,IT,Analyst,25-09-2026,Present,None,8,Deepak Nair,ajay.reddy484@company.com,9927996786,On Time
+EMP485,Nisha Patel,Operations,Team Lead,19-05-2026,Half Day,None,4,Kavitha Devi,nisha.patel485@company.com,9630617026,Half Day
+EMP486,Harish Sharma,Finance,Senior Executive,25-10-2026,Present,None,8,Rahul Kumar,harish.sharma486@company.com,9433656110,Client Meeting
+EMP487,Harish Reddy,Sales,Manager,17-10-2026,Present,None,9,Anitha Raj,harish.reddy487@company.com,9845578207,Regular Shift
+EMP488,Vijay Raj,IT,Analyst,14-12-2026,Present,None,8,Deepak Nair,vijay.raj488@company.com,9283612408,Training
+EMP489,Arun Patel,Operations,Executive,22-07-2026,Present,None,9,Kavitha Devi,arun.patel489@company.com,9376570255,On Time
+EMP490,Varun Kumar,Marketing,Executive,16-02-2026,Leave,Loss of Pay,0,Suresh Babu,varun.kumar490@company.com,9864960020,Approved Leave
+EMP491,Varun Iyer,HR,Executive,26-09-2026,Present,None,9,Priya Sharma,varun.iyer491@company.com,9907326206,Training
+EMP492,Anitha Nair,HR,Executive,02-01-2026,Present,None,10,Priya Sharma,anitha.nair492@company.com,9949564957,On Time
+EMP493,Mohan Menon,Finance,Senior Executive,18-11-2026,Present,None,8,Rahul Kumar,mohan.menon493@company.com,9699058841,Completed Tasks
+EMP494,Priya Menon,Sales,Executive,04-12-2026,Leave,Loss of Pay,0,Anitha Raj,priya.menon494@company.com,9510507814,Approved Leave
+EMP495,Anitha Nair,Marketing,Manager,22-08-2026,Present,None,9,Suresh Babu,anitha.nair495@company.com,9482020054,On Time
+EMP496,Pooja Iyer,HR,Manager,26-03-2026,Present,None,10,Priya Sharma,pooja.iyer496@company.com,9294009193,On Time
+EMP497,Vijay Menon,Operations,Executive,02-03-2026,Present,None,10,Kavitha Devi,vijay.menon497@company.com,9818538175,Regular Shift
+EMP498,Rahul Nair,HR,Senior Executive,17-01-2026,Present,None,8,Priya Sharma,rahul.nair498@company.com,9130634160,Completed Tasks
+EMP499,Kiran Patel,IT,Analyst,05-12-2026,Leave,Casual Leave,0,Deepak Nair,kiran.patel499@company.com,9035456411,Approved Leave
+EMP500,Nisha Kumar,Customer Support,Team Lead,09-09-2026,Present,None,8,Arjun Menon,nisha.kumar500@company.com,9594510350,Regular Shift
+EMP501,Ramesh Sharma,Sales,Team Lead,22-09-2026,Leave,Earned Leave,0,Anitha Raj,ramesh.sharma501@company.com,9164386459,Personal Leave
+EMP502,Priya Iyer,Marketing,Analyst,13-04-2026,Present,None,10,Suresh Babu,priya.iyer502@company.com,9548631213,Completed Tasks
+EMP503,Sneha Singh,Operations,Senior Executive,03-04-2026,Present,None,10,Kavitha Devi,sneha.singh503@company.com,9587226966,Completed Tasks
+EMP504,Rahul Patel,Sales,Executive,23-07-2026,Present,None,10,Anitha Raj,rahul.patel504@company.com,9986414472,On Time
+EMP505,Ajay Iyer,HR,Senior Executive,25-02-2026,Present,None,9,Priya Sharma,ajay.iyer505@company.com,9628165879,On Time
+EMP506,Kiran Singh,Finance,Assistant Manager,09-12-2026,Absent,Sick Leave,0,Rahul Kumar,kiran.singh506@company.com,9039506954,Absent
+EMP507,Deepak Raj,Sales,Executive,20-10-2026,Present,None,9,Anitha Raj,deepak.raj507@company.com,9536432422,Regular Shift
+EMP508,Varun Kumar,IT,Team Lead,14-05-2026,Present,None,9,Deepak Nair,varun.kumar508@company.com,9880663139,On Time
+EMP509,Lakshmi Patel,HR,Manager,15-07-2026,Absent,Casual Leave,0,Priya Sharma,lakshmi.patel509@company.com,9872282644,Absent
+EMP510,Deepak Iyer,Customer Support,Analyst,18-10-2026,Present,None,8,Arjun Menon,deepak.iyer510@company.com,9383722420,Training
+EMP511,Sneha Singh,Customer Support,Executive,05-07-2026,Present,None,10,Arjun Menon,sneha.singh511@company.com,9301847984,Training
+EMP512,Vijay Iyer,Marketing,Analyst,21-03-2026,WFH,None,8,Suresh Babu,vijay.iyer512@company.com,9176423527,Work From Home
+EMP513,Pooja Singh,Finance,Analyst,14-01-2026,Present,None,10,Rahul Kumar,pooja.singh513@company.com,9201814732,Regular Shift
+EMP514,Lakshmi Sharma,Customer Support,Team Lead,22-08-2026,Present,None,9,Arjun Menon,lakshmi.sharma514@company.com,9569537011,Client Meeting
+EMP515,Kiran Singh,Marketing,Analyst,31-10-2026,Present,None,8,Suresh Babu,kiran.singh515@company.com,9008040894,Training
+EMP516,Pooja Reddy,Finance,Senior Executive,25-05-2026,Present,None,10,Rahul Kumar,pooja.reddy516@company.com,9143391378,Training
+EMP517,Divya Menon,Marketing,Manager,23-05-2026,Present,None,10,Suresh Babu,divya.menon517@company.com,9648085663,Client Meeting
+EMP518,Meena Reddy,Customer Support,Team Lead,06-04-2026,Half Day,None,4,Arjun Menon,meena.reddy518@company.com,9229291209,Half Day
+EMP519,Priya Reddy,IT,Assistant Manager,22-02-2026,Present,None,10,Deepak Nair,priya.reddy519@company.com,9678930989,On Time
+EMP520,Harish Iyer,IT,Assistant Manager,20-03-2026,Present,None,9,Deepak Nair,harish.iyer520@company.com,9861691879,Regular Shift
+EMP521,Ramesh Reddy,Finance,Analyst,12-08-2026,Present,None,8,Rahul Kumar,ramesh.reddy521@company.com,9437912446,On Time
+EMP522,Ajay Reddy,Finance,Analyst,02-03-2026,Present,None,9,Rahul Kumar,ajay.reddy522@company.com,9566113883,Training
+EMP523,Arun Patel,IT,Analyst,22-12-2026,WFH,None,8,Deepak Nair,arun.patel523@company.com,9171827449,Work From Home
+EMP524,Deepak Das,Finance,Senior Executive,08-05-2026,Present,None,9,Rahul Kumar,deepak.das524@company.com,9880102156,Training
+EMP525,Ramesh Raj,Sales,Team Lead,05-02-2026,Present,None,9,Anitha Raj,ramesh.raj525@company.com,9062299924,Training
+EMP526,Divya Menon,Customer Support,Analyst,19-05-2026,Present,None,8,Arjun Menon,divya.menon526@company.com,9967062943,Training
+EMP527,Divya Das,HR,Senior Executive,15-03-2026,Present,None,10,Priya Sharma,divya.das527@company.com,9032935701,Regular Shift
+EMP528,Divya Nair,Operations,Team Lead,02-02-2026,Present,None,10,Kavitha Devi,divya.nair528@company.com,9721143356,Regular Shift
+EMP529,Kavitha Iyer,Operations,Senior Executive,27-06-2026,Present,None,8,Kavitha Devi,kavitha.iyer529@company.com,9778729314,On Time
+EMP530,Rahul Das,Finance,Senior Executive,23-04-2026,Present,None,10,Rahul Kumar,rahul.das530@company.com,9867439106,On Time
+EMP531,Arun Sharma,Customer Support,Analyst,01-02-2026,Present,None,10,Arjun Menon,arun.sharma531@company.com,9100098708,Training
+EMP532,Lakshmi Sharma,Operations,Executive,02-04-2026,Present,None,9,Kavitha Devi,lakshmi.sharma532@company.com,9199124732,Training
+EMP533,Kavitha Kumar,Operations,Senior Executive,04-06-2026,Present,None,8,Kavitha Devi,kavitha.kumar533@company.com,9806982266,Completed Tasks
+EMP534,Divya Das,Marketing,Analyst,05-07-2026,Present,None,8,Suresh Babu,divya.das534@company.com,9875879101,Completed Tasks
+EMP535,Vijay Sharma,Marketing,Analyst,24-12-2026,WFH,None,8,Suresh Babu,vijay.sharma535@company.com,9374949965,Work From Home
+EMP536,Vijay Das,Operations,Senior Executive,19-12-2026,Present,None,9,Kavitha Devi,vijay.das536@company.com,9821221458,Regular Shift
+EMP537,Anitha Patel,Customer Support,Executive,25-07-2026,Present,None,10,Arjun Menon,anitha.patel537@company.com,9468316218,Client Meeting
+EMP538,Vijay Iyer,Finance,Assistant Manager,07-07-2026,Present,None,10,Rahul Kumar,vijay.iyer538@company.com,9128017083,On Time
+EMP539,Vijay Reddy,Operations,Team Lead,12-10-2026,Present,None,10,Kavitha Devi,vijay.reddy539@company.com,9327813729,Client Meeting
+EMP540,Sneha Kumar,HR,Senior Executive,27-07-2026,Present,None,9,Priya Sharma,sneha.kumar540@company.com,9311513157,Training
+EMP541,Harish Patel,IT,Team Lead,03-01-2026,Present,None,10,Deepak Nair,harish.patel541@company.com,9592043314,Training
+EMP542,Kavitha Singh,IT,Team Lead,03-06-2026,Present,None,10,Deepak Nair,kavitha.singh542@company.com,9394570782,Regular Shift
+EMP543,Harish Menon,IT,Analyst,11-10-2026,Present,None,8,Deepak Nair,harish.menon543@company.com,9922584815,Regular Shift
+EMP544,Mohan Das,Customer Support,Executive,28-07-2026,Present,None,9,Arjun Menon,mohan.das544@company.com,9357471209,Client Meeting
+EMP545,Divya Nair,Finance,Senior Executive,12-09-2026,Leave,Casual Leave,0,Rahul Kumar,divya.nair545@company.com,9888974000,Medical Leave
+EMP546,Mohan Reddy,Customer Support,Team Lead,01-08-2026,Present,None,10,Arjun Menon,mohan.reddy546@company.com,9739519362,Client Meeting
+EMP547,Arun Raj,Operations,Senior Executive,11-03-2026,Present,None,8,Kavitha Devi,arun.raj547@company.com,9382260620,On Time
+EMP548,Kavitha Das,Customer Support,Team Lead,28-07-2026,Present,None,10,Arjun Menon,kavitha.das548@company.com,9494502842,Client Meeting
+EMP549,Priya Iyer,Customer Support,Executive,05-06-2026,Present,None,9,Arjun Menon,priya.iyer549@company.com,9314548221,Completed Tasks
+EMP550,Kavitha Raj,Sales,Executive,26-10-2026,Present,None,8,Anitha Raj,kavitha.raj550@company.com,9392379090,Training
+EMP551,Varun Raj,Customer Support,Executive,11-12-2026,Present,None,9,Arjun Menon,varun.raj551@company.com,9314161215,Completed Tasks
+EMP552,Varun Patel,Sales,Executive,30-07-2026,Present,None,8,Anitha Raj,varun.patel552@company.com,9751932001,Client Meeting
+EMP553,Divya Patel,Sales,Team Lead,28-05-2026,Present,None,8,Anitha Raj,divya.patel553@company.com,9382243958,Client Meeting
+EMP554,Lakshmi Raj,Customer Support,Analyst,01-11-2026,Present,None,8,Arjun Menon,lakshmi.raj554@company.com,9859758505,Completed Tasks
+EMP555,Mohan Raj,IT,Analyst,12-05-2026,Present,None,9,Deepak Nair,mohan.raj555@company.com,9183606760,On Time
+EMP556,Ramesh Reddy,Customer Support,Executive,04-08-2026,Present,None,10,Arjun Menon,ramesh.reddy556@company.com,9359124479,Client Meeting
+EMP557,Anitha Kumar,IT,Analyst,09-08-2026,Present,None,10,Deepak Nair,anitha.kumar557@company.com,9029247705,Regular Shift
+EMP558,Lakshmi Sharma,Customer Support,Executive,06-02-2026,Present,None,8,Arjun Menon,lakshmi.sharma558@company.com,9652415410,On Time
+EMP559,Meena Kumar,IT,Assistant Manager,03-02-2026,Present,None,8,Deepak Nair,meena.kumar559@company.com,9509831147,On Time
+EMP560,Sneha Sharma,Marketing,Analyst,14-11-2026,WFH,None,8,Suresh Babu,sneha.sharma560@company.com,9128528987,Work From Home
+EMP561,Anitha Iyer,Finance,Assistant Manager,03-12-2026,Present,None,10,Rahul Kumar,anitha.iyer561@company.com,9661219874,On Time
+EMP562,Ramesh Menon,Operations,Senior Executive,27-05-2026,WFH,None,8,Kavitha Devi,ramesh.menon562@company.com,9828189680,Work From Home
+EMP563,Deepak Nair,Finance,Analyst,31-10-2026,Leave,Sick Leave,0,Rahul Kumar,deepak.nair563@company.com,9599322931,Medical Leave
+EMP564,Kiran Das,Sales,Team Lead,16-02-2026,Present,None,8,Anitha Raj,kiran.das564@company.com,9792747065,Client Meeting
+EMP565,Suresh Singh,Finance,Assistant Manager,24-07-2026,Present,None,8,Rahul Kumar,suresh.singh565@company.com,9646156813,Regular Shift
+EMP566,Deepak Reddy,IT,Team Lead,24-02-2026,Present,None,9,Deepak Nair,deepak.reddy566@company.com,9309118273,Completed Tasks
+EMP567,Suresh Das,HR,Manager,24-07-2026,Present,None,10,Priya Sharma,suresh.das567@company.com,9821629326,Client Meeting
+EMP568,Lakshmi Raj,Marketing,Analyst,27-09-2026,Present,None,9,Suresh Babu,lakshmi.raj568@company.com,9096683835,Completed Tasks
+EMP569,Mohan Singh,IT,Analyst,17-01-2026,Present,None,10,Deepak Nair,mohan.singh569@company.com,9175960039,Client Meeting
+EMP570,Anitha Das,Operations,Team Lead,21-03-2026,Present,None,9,Kavitha Devi,anitha.das570@company.com,9514038003,Client Meeting
+EMP571,Rahul Iyer,IT,Analyst,02-03-2026,Present,None,8,Deepak Nair,rahul.iyer571@company.com,9624605999,Completed Tasks
+EMP572,Nisha Patel,Operations,Team Lead,25-08-2026,Present,None,9,Kavitha Devi,nisha.patel572@company.com,9023232703,Completed Tasks
+EMP573,Meena Sharma,Marketing,Manager,15-10-2026,Present,None,8,Suresh Babu,meena.sharma573@company.com,9604110980,Regular Shift
+EMP574,Arun Das,Marketing,Executive,20-07-2026,Absent,Casual Leave,0,Suresh Babu,arun.das574@company.com,9611928029,Absent
+EMP575,Ajay Das,Finance,Assistant Manager,18-05-2026,WFH,None,8,Rahul Kumar,ajay.das575@company.com,9922285962,Work From Home
+EMP576,Divya Das,IT,Assistant Manager,09-12-2026,Present,None,10,Deepak Nair,divya.das576@company.com,9273548114,Training
+EMP577,Lakshmi Raj,Sales,Team Lead,14-09-2026,Present,None,9,Anitha Raj,lakshmi.raj577@company.com,9859330844,Client Meeting
+EMP578,Ajay Iyer,Marketing,Manager,11-11-2026,Half Day,None,4,Suresh Babu,ajay.iyer578@company.com,9983466752,Half Day
+EMP579,Kavitha Kumar,Customer Support,Analyst,26-09-2026,Present,None,8,Arjun Menon,kavitha.kumar579@company.com,9480214091,Client Meeting
+EMP580,Ramesh Iyer,IT,Analyst,03-07-2026,Present,None,10,Deepak Nair,ramesh.iyer580@company.com,9289980254,Completed Tasks
+EMP581,Kavitha Nair,Operations,Senior Executive,07-07-2026,WFH,None,8,Kavitha Devi,kavitha.nair581@company.com,9444367201,Work From Home
+EMP582,Mohan Reddy,IT,Assistant Manager,25-07-2026,Present,None,8,Deepak Nair,mohan.reddy582@company.com,9768827229,On Time
+EMP583,Kavitha Reddy,HR,Senior Executive,15-01-2026,Present,None,10,Priya Sharma,kavitha.reddy583@company.com,9448058946,Completed Tasks
+EMP584,Lakshmi Singh,Marketing,Manager,22-11-2026,WFH,None,8,Suresh Babu,lakshmi.singh584@company.com,9661556945,Work From Home
+EMP585,Harish Reddy,Sales,Executive,31-03-2026,Present,None,8,Anitha Raj,harish.reddy585@company.com,9367110213,On Time
+EMP586,Lakshmi Kumar,Marketing,Manager,05-09-2026,Present,None,9,Suresh Babu,lakshmi.kumar586@company.com,9427165508,Client Meeting
+EMP587,Pooja Nair,Sales,Executive,20-05-2026,Present,None,10,Anitha Raj,pooja.nair587@company.com,9226918461,Client Meeting
+EMP588,Lakshmi Sharma,Sales,Manager,04-04-2026,WFH,None,8,Anitha Raj,lakshmi.sharma588@company.com,9230052050,Work From Home
+EMP589,Anitha Sharma,HR,Senior Executive,14-08-2026,Present,None,8,Priya Sharma,anitha.sharma589@company.com,9612969082,Regular Shift
+EMP590,Sneha Iyer,Customer Support,Team Lead,06-05-2026,Present,None,8,Arjun Menon,sneha.iyer590@company.com,9763330996,Regular Shift
+EMP591,Arun Iyer,Operations,Senior Executive,02-04-2026,Present,None,10,Kavitha Devi,arun.iyer591@company.com,9880727492,Training
+EMP592,Harish Singh,Sales,Manager,24-06-2026,WFH,None,8,Anitha Raj,harish.singh592@company.com,9229116642,Work From Home
+EMP593,Ajay Patel,IT,Assistant Manager,02-05-2026,Present,None,10,Deepak Nair,ajay.patel593@company.com,9306100789,Training
+EMP594,Deepak Kumar,Marketing,Manager,09-01-2026,Present,None,8,Suresh Babu,deepak.kumar594@company.com,9689350309,Completed Tasks
+EMP595,Mohan Sharma,IT,Analyst,04-12-2026,Present,None,10,Deepak Nair,mohan.sharma595@company.com,9809369073,Completed Tasks
+EMP596,Kavitha Kumar,HR,Manager,19-12-2026,Present,None,8,Priya Sharma,kavitha.kumar596@company.com,9492609711,Regular Shift
+EMP597,Meena Singh,Sales,Executive,28-08-2026,Present,None,10,Anitha Raj,meena.singh597@company.com,9441917081,Completed Tasks
+EMP598,Kavitha Sharma,HR,Executive,11-12-2026,Leave,Loss of Pay,0,Priya Sharma,kavitha.sharma598@company.com,9697824111,Approved Leave
+EMP599,Lakshmi Iyer,Marketing,Executive,29-03-2026,Present,None,8,Suresh Babu,lakshmi.iyer599@company.com,9888222961,Training
+EMP600,Arun Kumar,Operations,Team Lead,10-12-2026,Present,None,9,Kavitha Devi,arun.kumar600@company.com,9797942002,Client Meeting
+EMP601,Priya Sharma,Marketing,Manager,23-06-2026,Leave,Casual Leave,0,Suresh Babu,priya.sharma601@company.com,9723368829,Family Function
+EMP602,Ajay Singh,Sales,Executive,27-03-2026,Present,None,9,Anitha Raj,ajay.singh602@company.com,9479485936,Regular Shift
+EMP603,Priya Raj,Customer Support,Team Lead,27-06-2026,Present,None,10,Arjun Menon,priya.raj603@company.com,9049454150,Training
+EMP604,Ramesh Nair,Finance,Analyst,15-10-2026,Absent,Sick Leave,0,Rahul Kumar,ramesh.nair604@company.com,9917484800,Absent
+EMP605,Varun Sharma,Finance,Senior Executive,28-02-2026,Present,None,8,Rahul Kumar,varun.sharma605@company.com,9197488735,Regular Shift
+EMP606,Mohan Iyer,Operations,Executive,02-05-2026,Present,None,9,Kavitha Devi,mohan.iyer606@company.com,9986765416,On Time
+EMP607,Ajay Nair,HR,Manager,12-01-2026,Present,None,10,Priya Sharma,ajay.nair607@company.com,9503866080,Training
+EMP608,Ajay Kumar,Operations,Executive,01-10-2026,Present,None,9,Kavitha Devi,ajay.kumar608@company.com,9756697555,Client Meeting
+EMP609,Pooja Singh,Sales,Executive,08-07-2026,Present,None,8,Anitha Raj,pooja.singh609@company.com,9209455816,Client Meeting
+EMP610,Varun Iyer,HR,Senior Executive,13-09-2026,Present,None,8,Priya Sharma,varun.iyer610@company.com,9421298754,Client Meeting
+EMP611,Lakshmi Iyer,Operations,Team Lead,07-09-2026,Present,None,9,Kavitha Devi,lakshmi.iyer611@company.com,9365488415,Completed Tasks
+EMP612,Ajay Raj,Finance,Analyst,16-05-2026,Present,None,8,Rahul Kumar,ajay.raj612@company.com,9103872276,Training
+EMP613,Kiran Kumar,HR,Senior Executive,13-03-2026,Present,None,9,Priya Sharma,kiran.kumar613@company.com,9802523346,Training
+EMP614,Nisha Singh,Operations,Senior Executive,14-01-2026,Present,None,8,Kavitha Devi,nisha.singh614@company.com,9291034637,On Time
+EMP615,Nisha Das,HR,Executive,13-08-2026,Present,None,9,Priya Sharma,nisha.das615@company.com,9518919442,Training
+EMP616,Rahul Iyer,Finance,Senior Executive,06-09-2026,Present,None,10,Rahul Kumar,rahul.iyer616@company.com,9540380368,On Time
+EMP617,Priya Iyer,IT,Team Lead,21-01-2026,Present,None,10,Deepak Nair,priya.iyer617@company.com,9228753315,Regular Shift
+EMP618,Pooja Sharma,Finance,Analyst,15-09-2026,Present,None,10,Rahul Kumar,pooja.sharma618@company.com,9958643877,Completed Tasks
+EMP619,Sneha Iyer,Customer Support,Executive,08-04-2026,Present,None,8,Arjun Menon,sneha.iyer619@company.com,9641999178,Completed Tasks
+EMP620,Vijay Iyer,Finance,Senior Executive,22-08-2026,Present,None,9,Rahul Kumar,vijay.iyer620@company.com,9986044279,On Time
+EMP621,Kiran Das,Marketing,Executive,12-09-2026,Present,None,10,Suresh Babu,kiran.das621@company.com,9625084473,Client Meeting
+EMP622,Anitha Nair,HR,Senior Executive,21-07-2026,Present,None,10,Priya Sharma,anitha.nair622@company.com,9295713140,Completed Tasks
+EMP623,Meena Kumar,Marketing,Executive,03-08-2026,Present,None,9,Suresh Babu,meena.kumar623@company.com,9783933330,Completed Tasks
+EMP624,Kavitha Patel,IT,Analyst,29-01-2026,Present,None,9,Deepak Nair,kavitha.patel624@company.com,9678595842,Completed Tasks
+EMP625,Harish Nair,IT,Assistant Manager,20-09-2026,Leave,Loss of Pay,0,Deepak Nair,harish.nair625@company.com,9438846531,Medical Leave
+EMP626,Deepak Sharma,IT,Analyst,31-05-2026,Present,None,9,Deepak Nair,deepak.sharma626@company.com,9083089318,Regular Shift
+EMP627,Lakshmi Kumar,Marketing,Manager,03-08-2026,Present,None,10,Suresh Babu,lakshmi.kumar627@company.com,9328101340,Completed Tasks
+EMP628,Nisha Das,Marketing,Analyst,13-05-2026,Leave,Casual Leave,0,Suresh Babu,nisha.das628@company.com,9011340826,Family Function
+EMP629,Kiran Reddy,HR,Senior Executive,04-10-2026,Present,None,8,Priya Sharma,kiran.reddy629@company.com,9668401136,On Time
+EMP630,Varun Iyer,IT,Team Lead,11-06-2026,Present,None,8,Deepak Nair,varun.iyer630@company.com,9354776868,On Time
+EMP631,Sneha Menon,HR,Senior Executive,11-04-2026,WFH,None,8,Priya Sharma,sneha.menon631@company.com,9989599581,Work From Home
+EMP632,Ajay Nair,Customer Support,Team Lead,13-12-2026,Present,None,10,Arjun Menon,ajay.nair632@company.com,9753910766,On Time
+EMP633,Arun Nair,Sales,Manager,02-09-2026,Absent,Sick Leave,0,Anitha Raj,arun.nair633@company.com,9989715988,Absent
+EMP634,Ajay Singh,Sales,Manager,14-01-2026,Absent,Sick Leave,0,Anitha Raj,ajay.singh634@company.com,9139137849,Absent
+EMP635,Nisha Iyer,Customer Support,Team Lead,11-09-2026,Present,None,8,Arjun Menon,nisha.iyer635@company.com,9386063701,Completed Tasks
+EMP636,Harish Raj,IT,Team Lead,18-01-2026,Present,None,10,Deepak Nair,harish.raj636@company.com,9020646253,Training
+EMP637,Deepak Reddy,Sales,Manager,24-04-2026,WFH,None,8,Anitha Raj,deepak.reddy637@company.com,9563830326,Work From Home
+EMP638,Rahul Menon,Marketing,Manager,27-02-2026,Present,None,9,Suresh Babu,rahul.menon638@company.com,9213970413,Completed Tasks
+EMP639,Ramesh Raj,Sales,Team Lead,07-03-2026,Present,None,10,Anitha Raj,ramesh.raj639@company.com,9491290077,Regular Shift
+EMP640,Kavitha Menon,IT,Team Lead,05-11-2026,Present,None,9,Deepak Nair,kavitha.menon640@company.com,9734960389,Training
+EMP641,Harish Raj,IT,Analyst,21-03-2026,Present,None,8,Deepak Nair,harish.raj641@company.com,9734418520,Completed Tasks
+EMP642,Harish Iyer,Finance,Senior Executive,16-05-2026,Present,None,9,Rahul Kumar,harish.iyer642@company.com,9832696231,Training
+EMP643,Deepak Reddy,IT,Team Lead,25-06-2026,Present,None,8,Deepak Nair,deepak.reddy643@company.com,9319122804,Training
+EMP644,Vijay Das,Customer Support,Executive,07-08-2026,Present,None,8,Arjun Menon,vijay.das644@company.com,9567062885,Training
+EMP645,Vijay Kumar,Sales,Manager,27-11-2026,Present,None,10,Anitha Raj,vijay.kumar645@company.com,9895684654,Client Meeting
+EMP646,Kiran Menon,Sales,Manager,27-02-2026,Present,None,8,Anitha Raj,kiran.menon646@company.com,9443362524,On Time
+EMP647,Divya Das,Operations,Executive,01-10-2026,Present,None,8,Kavitha Devi,divya.das647@company.com,9566344923,Completed Tasks
+EMP648,Anitha Kumar,Finance,Senior Executive,25-07-2026,Present,None,9,Rahul Kumar,anitha.kumar648@company.com,9822572314,Training
+EMP649,Sneha Nair,Sales,Manager,17-06-2026,Present,None,9,Anitha Raj,sneha.nair649@company.com,9957211296,On Time
+EMP650,Deepak Iyer,Customer Support,Team Lead,13-10-2026,Present,None,10,Arjun Menon,deepak.iyer650@company.com,9674133925,Completed Tasks
+EMP651,Suresh Raj,Sales,Team Lead,16-01-2026,Present,None,9,Anitha Raj,suresh.raj651@company.com,9337070304,Client Meeting
+EMP652,Vijay Singh,Sales,Executive,17-08-2026,Present,None,10,Anitha Raj,vijay.singh652@company.com,9631454661,Training
+EMP653,Meena Nair,HR,Manager,10-04-2026,Present,None,10,Priya Sharma,meena.nair653@company.com,9434199151,Client Meeting
+EMP654,Meena Raj,Marketing,Manager,30-05-2026,Present,None,9,Suresh Babu,meena.raj654@company.com,9235768446,Regular Shift
+EMP655,Harish Iyer,HR,Executive,09-10-2026,Present,None,9,Priya Sharma,harish.iyer655@company.com,9307128743,Regular Shift
+EMP656,Suresh Kumar,Customer Support,Team Lead,08-11-2026,Leave,Earned Leave,0,Arjun Menon,suresh.kumar656@company.com,9170375800,Approved Leave
+EMP657,Suresh Raj,Operations,Team Lead,26-09-2026,Present,None,8,Kavitha Devi,suresh.raj657@company.com,9641749616,On Time
+EMP658,Suresh Menon,HR,Manager,04-11-2026,Present,None,10,Priya Sharma,suresh.menon658@company.com,9502641139,Regular Shift
+EMP659,Harish Das,Finance,Senior Executive,30-06-2026,Present,None,8,Rahul Kumar,harish.das659@company.com,9027749155,Training
+EMP660,Deepak Das,Marketing,Executive,22-06-2026,Present,None,8,Suresh Babu,deepak.das660@company.com,9756190130,On Time
+EMP661,Varun Reddy,Finance,Analyst,03-11-2026,Present,None,9,Rahul Kumar,varun.reddy661@company.com,9285476405,On Time
+EMP662,Deepak Reddy,Finance,Senior Executive,14-11-2026,Present,None,8,Rahul Kumar,deepak.reddy662@company.com,9085229035,Training
+EMP663,Suresh Menon,IT,Analyst,20-09-2026,Present,None,10,Deepak Nair,suresh.menon663@company.com,9115009977,Regular Shift
+EMP664,Rahul Singh,IT,Analyst,07-04-2026,Absent,Casual Leave,0,Deepak Nair,rahul.singh664@company.com,9104794265,Absent
+EMP665,Rahul Sharma,Customer Support,Executive,14-08-2026,Present,None,10,Arjun Menon,rahul.sharma665@company.com,9844032791,Regular Shift
+EMP666,Ramesh Kumar,Sales,Executive,11-12-2026,Leave,Sick Leave,0,Anitha Raj,ramesh.kumar666@company.com,9060710257,Family Function
+EMP667,Kavitha Kumar,Marketing,Analyst,18-08-2026,Present,None,9,Suresh Babu,kavitha.kumar667@company.com,9675890486,On Time
+EMP668,Ajay Nair,Marketing,Executive,02-03-2026,Absent,Casual Leave,0,Suresh Babu,ajay.nair668@company.com,9489374075,Absent
+EMP669,Divya Reddy,Operations,Senior Executive,06-02-2026,Present,None,8,Kavitha Devi,divya.reddy669@company.com,9817741205,Completed Tasks
+EMP670,Pooja Singh,Sales,Team Lead,22-01-2026,Present,None,10,Anitha Raj,pooja.singh670@company.com,9637278253,Training
+EMP671,Kiran Reddy,HR,Senior Executive,09-12-2026,Present,None,10,Priya Sharma,kiran.reddy671@company.com,9351528820,Training
+EMP672,Rahul Das,HR,Executive,18-07-2026,Absent,Casual Leave,0,Priya Sharma,rahul.das672@company.com,9166239981,Absent
+EMP673,Pooja Iyer,IT,Analyst,09-04-2026,Present,None,10,Deepak Nair,pooja.iyer673@company.com,9479994777,Regular Shift
+EMP674,Rahul Singh,Finance,Analyst,29-10-2026,Absent,Sick Leave,0,Rahul Kumar,rahul.singh674@company.com,9310029007,Absent
+EMP675,Arun Raj,Customer Support,Team Lead,28-04-2026,Present,None,10,Arjun Menon,arun.raj675@company.com,9522390334,Regular Shift
+EMP676,Ramesh Nair,Marketing,Manager,19-04-2026,Present,None,8,Suresh Babu,ramesh.nair676@company.com,9401498058,On Time
+EMP677,Harish Patel,Marketing,Executive,15-01-2026,WFH,None,8,Suresh Babu,harish.patel677@company.com,9652232720,Work From Home
+EMP678,Ajay Sharma,Finance,Senior Executive,09-02-2026,Present,None,10,Rahul Kumar,ajay.sharma678@company.com,9367846627,On Time
+EMP679,Meena Patel,Customer Support,Team Lead,10-09-2026,Present,None,8,Arjun Menon,meena.patel679@company.com,9214197997,Regular Shift
+EMP680,Deepak Menon,IT,Analyst,15-06-2026,Present,None,8,Deepak Nair,deepak.menon680@company.com,9306292558,Training
+EMP681,Arun Singh,Finance,Assistant Manager,25-04-2026,Present,None,10,Rahul Kumar,arun.singh681@company.com,9481863618,On Time
+EMP682,Divya Menon,Marketing,Manager,27-06-2026,Leave,Casual Leave,0,Suresh Babu,divya.menon682@company.com,9859648605,Personal Leave
+EMP683,Divya Nair,IT,Assistant Manager,30-07-2026,Present,None,10,Deepak Nair,divya.nair683@company.com,9572100410,Regular Shift
+EMP684,Sneha Raj,HR,Executive,25-05-2026,Present,None,8,Priya Sharma,sneha.raj684@company.com,9223451210,Completed Tasks
+EMP685,Sneha Das,HR,Manager,13-12-2026,Present,None,9,Priya Sharma,sneha.das685@company.com,9200210618,Training
+EMP686,Harish Menon,HR,Executive,15-01-2026,Present,None,8,Priya Sharma,harish.menon686@company.com,9126169586,Training
+EMP687,Priya Sharma,Operations,Team Lead,14-10-2026,Present,None,9,Kavitha Devi,priya.sharma687@company.com,9635686175,Training
+EMP688,Ramesh Raj,IT,Team Lead,12-11-2026,Present,None,10,Deepak Nair,ramesh.raj688@company.com,9307449664,Training
+EMP689,Rahul Menon,Customer Support,Executive,23-09-2026,Present,None,9,Arjun Menon,rahul.menon689@company.com,9256073496,Completed Tasks
+EMP690,Nisha Sharma,Operations,Team Lead,27-02-2026,Present,None,9,Kavitha Devi,nisha.sharma690@company.com,9296328716,Client Meeting
+EMP691,Priya Iyer,Sales,Team Lead,20-08-2026,Present,None,8,Anitha Raj,priya.iyer691@company.com,9677803859,On Time
+EMP692,Arun Singh,Finance,Senior Executive,28-06-2026,Present,None,8,Rahul Kumar,arun.singh692@company.com,9911116973,Completed Tasks
+EMP693,Nisha Singh,IT,Assistant Manager,02-03-2026,Present,None,8,Deepak Nair,nisha.singh693@company.com,9409856833,Training
+EMP694,Meena Kumar,Sales,Manager,02-04-2026,Present,None,10,Anitha Raj,meena.kumar694@company.com,9160446618,On Time
+EMP695,Deepak Sharma,Operations,Team Lead,03-02-2026,Present,None,8,Kavitha Devi,deepak.sharma695@company.com,9605792064,Completed Tasks
+EMP696,Divya Nair,Operations,Executive,08-10-2026,Present,None,10,Kavitha Devi,divya.nair696@company.com,9610557952,Completed Tasks
+EMP697,Varun Das,IT,Assistant Manager,30-04-2026,Present,None,10,Deepak Nair,varun.das697@company.com,9820020536,Client Meeting
+EMP698,Lakshmi Iyer,Sales,Executive,16-05-2026,Present,None,8,Anitha Raj,lakshmi.iyer698@company.com,9988962080,On Time
+EMP699,Priya Patel,IT,Analyst,15-06-2026,Present,None,9,Deepak Nair,priya.patel699@company.com,9410536583,Client Meeting
+EMP700,Rahul Iyer,IT,Team Lead,29-04-2026,Present,None,8,Deepak Nair,rahul.iyer700@company.com,9997669377,Regular Shift
+EMP701,Sneha Iyer,Finance,Senior Executive,24-08-2026,Present,None,9,Rahul Kumar,sneha.iyer701@company.com,9676832909,Completed Tasks
+EMP702,Deepak Raj,Operations,Senior Executive,30-01-2026,WFH,None,8,Kavitha Devi,deepak.raj702@company.com,9337925128,Work From Home
+EMP703,Nisha Patel,HR,Executive,22-12-2026,Present,None,10,Priya Sharma,nisha.patel703@company.com,9757961872,On Time
+EMP704,Kiran Nair,HR,Manager,01-12-2026,Present,None,8,Priya Sharma,kiran.nair704@company.com,9754988961,Regular Shift
+EMP705,Meena Patel,Marketing,Executive,11-11-2026,Present,None,10,Suresh Babu,meena.patel705@company.com,9862529868,On Time
+EMP706,Divya Sharma,Operations,Team Lead,29-09-2026,Present,None,9,Kavitha Devi,divya.sharma706@company.com,9838461103,Training
+EMP707,Ajay Raj,Finance,Senior Executive,13-01-2026,Present,None,9,Rahul Kumar,ajay.raj707@company.com,9778071502,Regular Shift
+EMP708,Mohan Kumar,Customer Support,Executive,29-06-2026,Leave,Loss of Pay,0,Arjun Menon,mohan.kumar708@company.com,9173096626,Approved Leave
+EMP709,Harish Singh,Operations,Team Lead,17-11-2026,Present,None,8,Kavitha Devi,harish.singh709@company.com,9634711818,On Time
+EMP710,Deepak Singh,IT,Analyst,13-06-2026,Leave,Sick Leave,0,Deepak Nair,deepak.singh710@company.com,9477995652,Approved Leave
+EMP711,Lakshmi Reddy,Marketing,Executive,03-10-2026,Present,None,10,Suresh Babu,lakshmi.reddy711@company.com,9339215060,Training
+EMP712,Meena Reddy,Sales,Executive,31-08-2026,Present,None,9,Anitha Raj,meena.reddy712@company.com,9224059827,Training
+EMP713,Ramesh Singh,Marketing,Executive,02-11-2026,Present,None,8,Suresh Babu,ramesh.singh713@company.com,9418286305,Client Meeting
+EMP714,Anitha Das,Customer Support,Team Lead,07-11-2026,Present,None,10,Arjun Menon,anitha.das714@company.com,9410114084,On Time
+EMP715,Meena Kumar,Marketing,Executive,10-01-2026,Present,None,8,Suresh Babu,meena.kumar715@company.com,9278292379,Completed Tasks
+EMP716,Divya Menon,Operations,Executive,16-04-2026,Leave,Casual Leave,0,Kavitha Devi,divya.menon716@company.com,9216912291,Medical Leave
+EMP717,Anitha Sharma,Operations,Team Lead,20-06-2026,Present,None,9,Kavitha Devi,anitha.sharma717@company.com,9779498107,Regular Shift
+EMP718,Harish Menon,Customer Support,Executive,17-06-2026,Present,None,9,Arjun Menon,harish.menon718@company.com,9110516840,Client Meeting
+EMP719,Lakshmi Nair,Sales,Executive,17-06-2026,WFH,None,8,Anitha Raj,lakshmi.nair719@company.com,9682342208,Work From Home
+EMP720,Divya Das,HR,Senior Executive,09-08-2026,Present,None,10,Priya Sharma,divya.das720@company.com,9851463685,Regular Shift
+EMP721,Kiran Singh,HR,Manager,11-01-2026,Present,None,10,Priya Sharma,kiran.singh721@company.com,9017372537,Training
+EMP722,Arun Das,HR,Senior Executive,09-07-2026,Present,None,8,Priya Sharma,arun.das722@company.com,9707205918,Client Meeting
+EMP723,Suresh Menon,HR,Executive,05-12-2026,Present,None,9,Priya Sharma,suresh.menon723@company.com,9147583819,Completed Tasks
+EMP724,Kavitha Raj,Operations,Senior Executive,04-08-2026,Half Day,None,4,Kavitha Devi,kavitha.raj724@company.com,9676826727,Half Day
+EMP725,Anitha Reddy,IT,Assistant Manager,23-05-2026,WFH,None,8,Deepak Nair,anitha.reddy725@company.com,9205373860,Work From Home
+EMP726,Harish Sharma,HR,Manager,19-09-2026,WFH,None,8,Priya Sharma,harish.sharma726@company.com,9727906311,Work From Home
+EMP727,Varun Nair,Marketing,Analyst,07-01-2026,Present,None,9,Suresh Babu,varun.nair727@company.com,9566145742,Regular Shift
+EMP728,Kavitha Singh,Operations,Team Lead,22-08-2026,Present,None,10,Kavitha Devi,kavitha.singh728@company.com,9234780990,On Time
+EMP729,Sneha Das,Sales,Executive,24-08-2026,WFH,None,8,Anitha Raj,sneha.das729@company.com,9725893578,Work From Home
+EMP730,Lakshmi Das,Operations,Team Lead,06-04-2026,Present,None,8,Kavitha Devi,lakshmi.das730@company.com,9614902362,Regular Shift
+EMP731,Sneha Nair,Finance,Analyst,30-07-2026,Present,None,10,Rahul Kumar,sneha.nair731@company.com,9845123261,Training
+EMP732,Pooja Singh,Finance,Assistant Manager,29-10-2026,Present,None,10,Rahul Kumar,pooja.singh732@company.com,9972561888,Regular Shift
+EMP733,Deepak Reddy,Operations,Team Lead,20-07-2026,Present,None,8,Kavitha Devi,deepak.reddy733@company.com,9640141174,Training
+EMP734,Divya Iyer,Marketing,Manager,21-09-2026,Present,None,9,Suresh Babu,divya.iyer734@company.com,9206429739,Client Meeting
+EMP735,Divya Raj,Sales,Team Lead,29-09-2026,Present,None,8,Anitha Raj,divya.raj735@company.com,9385651564,Regular Shift
+EMP736,Priya Nair,Finance,Assistant Manager,11-02-2026,Present,None,9,Rahul Kumar,priya.nair736@company.com,9501038022,Completed Tasks
+EMP737,Arun Raj,Sales,Team Lead,18-10-2026,Present,None,8,Anitha Raj,arun.raj737@company.com,9215883837,Client Meeting
+EMP738,Mohan Reddy,Finance,Senior Executive,09-12-2026,Present,None,10,Rahul Kumar,mohan.reddy738@company.com,9910563879,Completed Tasks
+EMP739,Arun Raj,IT,Team Lead,13-11-2026,Present,None,9,Deepak Nair,arun.raj739@company.com,9834818840,Regular Shift
+EMP740,Harish Iyer,Operations,Executive,16-03-2026,Present,None,9,Kavitha Devi,harish.iyer740@company.com,9186874856,Regular Shift
+EMP741,Divya Patel,Finance,Senior Executive,16-01-2026,Present,None,8,Rahul Kumar,divya.patel741@company.com,9741516534,Regular Shift
+EMP742,Ramesh Nair,IT,Assistant Manager,17-04-2026,Present,None,8,Deepak Nair,ramesh.nair742@company.com,9161910357,Training
+EMP743,Arun Patel,Finance,Assistant Manager,04-04-2026,Present,None,9,Rahul Kumar,arun.patel743@company.com,9163171845,Regular Shift
+EMP744,Mohan Menon,HR,Manager,19-05-2026,WFH,None,8,Priya Sharma,mohan.menon744@company.com,9185934480,Work From Home
+EMP745,Lakshmi Raj,Customer Support,Executive,11-12-2026,Present,None,10,Arjun Menon,lakshmi.raj745@company.com,9731556634,Training
+EMP746,Lakshmi Nair,Operations,Team Lead,29-07-2026,Present,None,9,Kavitha Devi,lakshmi.nair746@company.com,9394350511,On Time
+EMP747,Harish Das,Marketing,Manager,14-05-2026,WFH,None,8,Suresh Babu,harish.das747@company.com,9660589026,Work From Home
+EMP748,Nisha Reddy,IT,Team Lead,21-11-2026,WFH,None,8,Deepak Nair,nisha.reddy748@company.com,9330309022,Work From Home
+EMP749,Divya Iyer,Customer Support,Executive,04-10-2026,Present,None,9,Arjun Menon,divya.iyer749@company.com,9090857412,Training
+EMP750,Mohan Reddy,Finance,Assistant Manager,25-02-2026,Present,None,8,Rahul Kumar,mohan.reddy750@company.com,9123579989,Completed Tasks
+EMP751,Varun Reddy,Finance,Senior Executive,28-07-2026,Present,None,8,Rahul Kumar,varun.reddy751@company.com,9993906498,Training
+EMP752,Vijay Raj,Marketing,Analyst,18-04-2026,Present,None,10,Suresh Babu,vijay.raj752@company.com,9068135156,On Time
+EMP753,Sneha Patel,Customer Support,Analyst,13-08-2026,Present,None,10,Arjun Menon,sneha.patel753@company.com,9578644070,Client Meeting
+EMP754,Rahul Kumar,Operations,Team Lead,13-08-2026,Present,None,9,Kavitha Devi,rahul.kumar754@company.com,9773368320,Client Meeting
+EMP755,Mohan Sharma,Operations,Senior Executive,08-06-2026,Leave,Sick Leave,0,Kavitha Devi,mohan.sharma755@company.com,9185007653,Family Function
+EMP756,Arun Iyer,Operations,Team Lead,25-04-2026,Present,None,8,Kavitha Devi,arun.iyer756@company.com,9553893772,Completed Tasks
+EMP757,Ramesh Iyer,Customer Support,Analyst,29-08-2026,Present,None,10,Arjun Menon,ramesh.iyer757@company.com,9393045763,Training
+EMP758,Mohan Reddy,Marketing,Executive,26-02-2026,Present,None,10,Suresh Babu,mohan.reddy758@company.com,9114568534,Client Meeting
+EMP759,Mohan Kumar,Finance,Assistant Manager,21-12-2026,Leave,Loss of Pay,0,Rahul Kumar,mohan.kumar759@company.com,9805610523,Family Function
+EMP760,Suresh Kumar,Customer Support,Analyst,01-08-2026,Present,None,9,Arjun Menon,suresh.kumar760@company.com,9291357571,On Time
+EMP761,Anitha Singh,Sales,Manager,10-02-2026,Leave,Sick Leave,0,Anitha Raj,anitha.singh761@company.com,9607724985,Approved Leave
+EMP762,Pooja Patel,Finance,Senior Executive,24-05-2026,Present,None,8,Rahul Kumar,pooja.patel762@company.com,9868941659,Completed Tasks
+EMP763,Kavitha Reddy,Operations,Senior Executive,10-08-2026,Present,None,9,Kavitha Devi,kavitha.reddy763@company.com,9591931165,Completed Tasks
+EMP764,Ramesh Patel,HR,Executive,21-05-2026,Present,None,10,Priya Sharma,ramesh.patel764@company.com,9902621789,Client Meeting
+EMP765,Nisha Reddy,IT,Assistant Manager,13-04-2026,Present,None,9,Deepak Nair,nisha.reddy765@company.com,9051294335,Training
+EMP766,Kiran Sharma,Sales,Team Lead,13-07-2026,Absent,Casual Leave,0,Anitha Raj,kiran.sharma766@company.com,9667866222,Absent
+EMP767,Sneha Das,Sales,Manager,11-05-2026,Present,None,10,Anitha Raj,sneha.das767@company.com,9876183940,Training
+EMP768,Deepak Sharma,HR,Senior Executive,20-02-2026,Present,None,9,Priya Sharma,deepak.sharma768@company.com,9905523637,Regular Shift
+EMP769,Sneha Raj,IT,Analyst,28-01-2026,Present,None,9,Deepak Nair,sneha.raj769@company.com,9115300060,Regular Shift
+EMP770,Vijay Singh,Finance,Analyst,17-07-2026,Present,None,9,Rahul Kumar,vijay.singh770@company.com,9873450916,Training
+EMP771,Anitha Reddy,HR,Senior Executive,20-07-2026,Present,None,8,Priya Sharma,anitha.reddy771@company.com,9669405778,Completed Tasks
+EMP772,Rahul Sharma,Finance,Senior Executive,26-12-2026,Present,None,9,Rahul Kumar,rahul.sharma772@company.com,9765272075,Regular Shift
+EMP773,Ramesh Patel,Marketing,Executive,18-04-2026,Present,None,9,Suresh Babu,ramesh.patel773@company.com,9328408635,Regular Shift
+EMP774,Lakshmi Kumar,Finance,Senior Executive,02-10-2026,Present,None,8,Rahul Kumar,lakshmi.kumar774@company.com,9606355221,On Time
+EMP775,Varun Iyer,Finance,Assistant Manager,22-09-2026,WFH,None,8,Rahul Kumar,varun.iyer775@company.com,9805352268,Work From Home
+EMP776,Kiran Patel,HR,Senior Executive,08-05-2026,Present,None,9,Priya Sharma,kiran.patel776@company.com,9222018133,On Time
+EMP777,Nisha Singh,HR,Senior Executive,16-08-2026,Present,None,9,Priya Sharma,nisha.singh777@company.com,9133922091,Training
+EMP778,Divya Patel,Finance,Assistant Manager,13-10-2026,Present,None,9,Rahul Kumar,divya.patel778@company.com,9183595492,Regular Shift
+EMP779,Varun Iyer,Customer Support,Executive,10-12-2026,Present,None,10,Arjun Menon,varun.iyer779@company.com,9753800600,On Time
+EMP780,Deepak Reddy,Customer Support,Analyst,12-04-2026,Present,None,10,Arjun Menon,deepak.reddy780@company.com,9333515979,Completed Tasks
+EMP781,Priya Kumar,Sales,Executive,28-01-2026,Present,None,8,Anitha Raj,priya.kumar781@company.com,9407997908,Client Meeting
+EMP782,Rahul Singh,Customer Support,Team Lead,15-12-2026,Present,None,8,Arjun Menon,rahul.singh782@company.com,9132564293,Client Meeting
+EMP783,Ramesh Iyer,Customer Support,Analyst,15-02-2026,Present,None,10,Arjun Menon,ramesh.iyer783@company.com,9155019832,Client Meeting
+EMP784,Vijay Sharma,Marketing,Analyst,14-02-2026,Present,None,10,Suresh Babu,vijay.sharma784@company.com,9900068617,Completed Tasks
+EMP785,Sneha Sharma,Operations,Senior Executive,13-02-2026,WFH,None,8,Kavitha Devi,sneha.sharma785@company.com,9224410086,Work From Home
+EMP786,Priya Nair,IT,Team Lead,30-05-2026,Present,None,8,Deepak Nair,priya.nair786@company.com,9929616885,Training
+EMP787,Ramesh Patel,Sales,Manager,25-09-2026,Present,None,10,Anitha Raj,ramesh.patel787@company.com,9446035177,Regular Shift
+EMP788,Deepak Kumar,Operations,Team Lead,07-08-2026,Leave,Casual Leave,0,Kavitha Devi,deepak.kumar788@company.com,9341292720,Medical Leave
+EMP789,Mohan Sharma,Sales,Manager,21-01-2026,Present,None,8,Anitha Raj,mohan.sharma789@company.com,9312867660,Training
+EMP790,Nisha Sharma,Sales,Manager,08-07-2026,Present,None,8,Anitha Raj,nisha.sharma790@company.com,9492957534,Client Meeting
+EMP791,Lakshmi Sharma,HR,Executive,12-09-2026,Present,None,9,Priya Sharma,lakshmi.sharma791@company.com,9168842368,Regular Shift
+EMP792,Anitha Raj,Sales,Team Lead,31-10-2026,Present,None,9,Anitha Raj,anitha.raj792@company.com,9022592535,Training
+EMP793,Nisha Singh,Sales,Team Lead,22-11-2026,WFH,None,8,Anitha Raj,nisha.singh793@company.com,9293876256,Work From Home
+EMP794,Vijay Raj,IT,Analyst,29-05-2026,Present,None,8,Deepak Nair,vijay.raj794@company.com,9147686041,Training
+EMP795,Priya Iyer,IT,Team Lead,21-10-2026,Present,None,10,Deepak Nair,priya.iyer795@company.com,9157804994,Regular Shift
+EMP796,Nisha Raj,HR,Senior Executive,16-10-2026,Present,None,9,Priya Sharma,nisha.raj796@company.com,9887294493,Regular Shift
+EMP797,Lakshmi Sharma,IT,Assistant Manager,24-01-2026,WFH,None,8,Deepak Nair,lakshmi.sharma797@company.com,9547109474,Work From Home
+EMP798,Ajay Patel,Finance,Assistant Manager,13-12-2026,Present,None,8,Rahul Kumar,ajay.patel798@company.com,9582120363,Training
+EMP799,Pooja Menon,Sales,Team Lead,16-03-2026,Present,None,8,Anitha Raj,pooja.menon799@company.com,9252896263,Client Meeting
+EMP800,Priya Kumar,Sales,Manager,28-09-2026,Present,None,9,Anitha Raj,priya.kumar800@company.com,9052121957,On Time
+EMP801,Nisha Menon,Finance,Analyst,04-01-2026,Present,None,10,Rahul Kumar,nisha.menon801@company.com,9483858687,Completed Tasks
+EMP802,Pooja Kumar,Operations,Executive,17-08-2026,Present,None,8,Kavitha Devi,pooja.kumar802@company.com,9568409355,Client Meeting
+EMP803,Anitha Menon,Finance,Assistant Manager,13-12-2026,Half Day,None,4,Rahul Kumar,anitha.menon803@company.com,9901782366,Half Day
+EMP804,Varun Menon,HR,Senior Executive,04-03-2026,WFH,None,8,Priya Sharma,varun.menon804@company.com,9096932885,Work From Home
+EMP805,Suresh Patel,Operations,Team Lead,07-07-2026,WFH,None,8,Kavitha Devi,suresh.patel805@company.com,9365847511,Work From Home
+EMP806,Divya Nair,HR,Senior Executive,19-10-2026,Leave,Earned Leave,0,Priya Sharma,divya.nair806@company.com,9039807435,Medical Leave
+EMP807,Ramesh Nair,Sales,Manager,06-09-2026,Absent,Sick Leave,0,Anitha Raj,ramesh.nair807@company.com,9383859357,Absent
+EMP808,Suresh Das,Customer Support,Executive,23-02-2026,Present,None,9,Arjun Menon,suresh.das808@company.com,9108080423,Training
+EMP809,Nisha Das,Customer Support,Analyst,17-11-2026,Present,None,9,Arjun Menon,nisha.das809@company.com,9515515337,Regular Shift
+EMP810,Ramesh Nair,Operations,Executive,24-04-2026,Present,None,9,Kavitha Devi,ramesh.nair810@company.com,9907825471,Training
+EMP811,Deepak Nair,Operations,Team Lead,05-08-2026,Present,None,10,Kavitha Devi,deepak.nair811@company.com,9648663217,Client Meeting
+EMP812,Arun Singh,Operations,Team Lead,25-11-2026,Present,None,9,Kavitha Devi,arun.singh812@company.com,9142823179,Client Meeting
+EMP813,Ramesh Kumar,Sales,Executive,02-12-2026,WFH,None,8,Anitha Raj,ramesh.kumar813@company.com,9753661408,Work From Home
+EMP814,Anitha Singh,HR,Senior Executive,10-12-2026,Leave,Loss of Pay,0,Priya Sharma,anitha.singh814@company.com,9870149265,Family Function
+EMP815,Anitha Sharma,Marketing,Executive,31-12-2026,WFH,None,8,Suresh Babu,anitha.sharma815@company.com,9117076315,Work From Home
+EMP816,Sneha Singh,IT,Analyst,04-06-2026,Present,None,10,Deepak Nair,sneha.singh816@company.com,9757292016,Regular Shift
+EMP817,Divya Patel,Marketing,Executive,02-05-2026,Present,None,9,Suresh Babu,divya.patel817@company.com,9296011634,Training
+EMP818,Pooja Kumar,IT,Assistant Manager,08-07-2026,Present,None,10,Deepak Nair,pooja.kumar818@company.com,9268538902,Training
+EMP819,Divya Nair,Customer Support,Analyst,04-11-2026,Present,None,9,Arjun Menon,divya.nair819@company.com,9256282450,On Time
+EMP820,Lakshmi Singh,Marketing,Manager,25-01-2026,Leave,Earned Leave,0,Suresh Babu,lakshmi.singh820@company.com,9235078545,Personal Leave
+EMP821,Nisha Iyer,IT,Assistant Manager,19-09-2026,Present,None,9,Deepak Nair,nisha.iyer821@company.com,9915617444,Completed Tasks
+EMP822,Arun Raj,Operations,Team Lead,14-07-2026,Present,None,9,Kavitha Devi,arun.raj822@company.com,9612723762,Regular Shift
+EMP823,Deepak Reddy,Marketing,Analyst,13-12-2026,Present,None,10,Suresh Babu,deepak.reddy823@company.com,9687860914,Regular Shift
+EMP824,Varun Raj,Finance,Senior Executive,10-07-2026,Present,None,9,Rahul Kumar,varun.raj824@company.com,9121338900,Client Meeting
+EMP825,Mohan Reddy,Finance,Senior Executive,09-11-2026,Present,None,10,Rahul Kumar,mohan.reddy825@company.com,9518283072,Completed Tasks
+EMP826,Nisha Nair,HR,Senior Executive,15-01-2026,Present,None,8,Priya Sharma,nisha.nair826@company.com,9245253650,Training
+EMP827,Ramesh Das,IT,Analyst,22-03-2026,Present,None,8,Deepak Nair,ramesh.das827@company.com,9064286819,Completed Tasks
+EMP828,Harish Nair,Operations,Team Lead,12-03-2026,Present,None,8,Kavitha Devi,harish.nair828@company.com,9237192781,Regular Shift
+EMP829,Mohan Patel,Finance,Senior Executive,19-03-2026,Present,None,10,Rahul Kumar,mohan.patel829@company.com,9599719591,Client Meeting
+EMP830,Anitha Nair,Finance,Analyst,23-09-2026,Present,None,8,Rahul Kumar,anitha.nair830@company.com,9433161989,Regular Shift
+EMP831,Pooja Patel,Finance,Assistant Manager,29-03-2026,Present,None,9,Rahul Kumar,pooja.patel831@company.com,9257578855,Completed Tasks
+EMP832,Priya Raj,Operations,Team Lead,01-02-2026,Half Day,None,4,Kavitha Devi,priya.raj832@company.com,9977175494,Half Day
+EMP833,Pooja Reddy,Finance,Assistant Manager,22-05-2026,Present,None,8,Rahul Kumar,pooja.reddy833@company.com,9051685692,Training
+EMP834,Suresh Singh,Finance,Analyst,26-11-2026,Leave,Casual Leave,0,Rahul Kumar,suresh.singh834@company.com,9285663738,Medical Leave
+EMP835,Arun Raj,Sales,Manager,04-09-2026,Present,None,8,Anitha Raj,arun.raj835@company.com,9845763236,Regular Shift
+EMP836,Pooja Kumar,Sales,Manager,05-04-2026,Present,None,10,Anitha Raj,pooja.kumar836@company.com,9236860596,Training
+EMP837,Ajay Singh,Sales,Team Lead,25-12-2026,Leave,Earned Leave,0,Anitha Raj,ajay.singh837@company.com,9852468514,Personal Leave
+EMP838,Suresh Menon,HR,Manager,23-12-2026,Present,None,8,Priya Sharma,suresh.menon838@company.com,9594711975,Training
+EMP839,Deepak Kumar,Sales,Executive,04-08-2026,Present,None,10,Anitha Raj,deepak.kumar839@company.com,9021199018,On Time
+EMP840,Rahul Nair,IT,Assistant Manager,20-07-2026,Present,None,8,Deepak Nair,rahul.nair840@company.com,9875441744,Client Meeting
+EMP841,Suresh Nair,IT,Analyst,24-08-2026,Present,None,10,Deepak Nair,suresh.nair841@company.com,9301707352,Regular Shift
+EMP842,Kiran Nair,IT,Analyst,31-01-2026,Present,None,9,Deepak Nair,kiran.nair842@company.com,9867331433,On Time
+EMP843,Divya Kumar,Marketing,Manager,18-01-2026,WFH,None,8,Suresh Babu,divya.kumar843@company.com,9224820643,Work From Home
+EMP844,Arun Iyer,Finance,Analyst,03-02-2026,Present,None,8,Rahul Kumar,arun.iyer844@company.com,9018777585,Completed Tasks
+EMP845,Suresh Raj,Finance,Analyst,12-02-2026,Present,None,9,Rahul Kumar,suresh.raj845@company.com,9622789838,Completed Tasks
+EMP846,Kavitha Reddy,Finance,Senior Executive,26-01-2026,Present,None,8,Rahul Kumar,kavitha.reddy846@company.com,9508864285,Regular Shift
+EMP847,Ramesh Singh,Operations,Executive,12-08-2026,Present,None,9,Kavitha Devi,ramesh.singh847@company.com,9918499988,Regular Shift
+EMP848,Ajay Sharma,IT,Assistant Manager,20-10-2026,Present,None,8,Deepak Nair,ajay.sharma848@company.com,9482597145,Completed Tasks
+EMP849,Meena Reddy,Customer Support,Executive,11-04-2026,Present,None,10,Arjun Menon,meena.reddy849@company.com,9201055850,Client Meeting
+EMP850,Lakshmi Kumar,Finance,Analyst,19-11-2026,Half Day,None,4,Rahul Kumar,lakshmi.kumar850@company.com,9479722506,Half Day
+EMP851,Lakshmi Patel,Sales,Manager,04-08-2026,Present,None,8,Anitha Raj,lakshmi.patel851@company.com,9711582714,Regular Shift
+EMP852,Vijay Reddy,IT,Team Lead,05-03-2026,Present,None,10,Deepak Nair,vijay.reddy852@company.com,9888352611,On Time
+EMP853,Priya Raj,IT,Team Lead,22-08-2026,Present,None,8,Deepak Nair,priya.raj853@company.com,9018118426,Client Meeting
+EMP854,Arun Raj,Operations,Executive,17-01-2026,Present,None,9,Kavitha Devi,arun.raj854@company.com,9552753536,Regular Shift
+EMP855,Nisha Das,Customer Support,Team Lead,11-06-2026,Present,None,9,Arjun Menon,nisha.das855@company.com,9348865807,On Time
+EMP856,Mohan Nair,HR,Senior Executive,05-02-2026,Present,None,8,Priya Sharma,mohan.nair856@company.com,9250720288,Training
+EMP857,Rahul Patel,HR,Executive,20-05-2026,WFH,None,8,Priya Sharma,rahul.patel857@company.com,9015129246,Work From Home
+EMP858,Varun Kumar,Operations,Senior Executive,23-02-2026,Present,None,9,Kavitha Devi,varun.kumar858@company.com,9993615529,Completed Tasks
+EMP859,Ramesh Singh,Operations,Executive,19-06-2026,Present,None,10,Kavitha Devi,ramesh.singh859@company.com,9200912626,Completed Tasks
+EMP860,Rahul Kumar,Finance,Senior Executive,25-06-2026,Leave,Loss of Pay,0,Rahul Kumar,rahul.kumar860@company.com,9175513012,Personal Leave
+EMP861,Pooja Kumar,HR,Senior Executive,24-10-2026,Present,None,10,Priya Sharma,pooja.kumar861@company.com,9902632994,Client Meeting
+EMP862,Arun Menon,Marketing,Executive,07-06-2026,WFH,None,8,Suresh Babu,arun.menon862@company.com,9602853847,Work From Home
+EMP863,Ramesh Nair,Marketing,Analyst,10-05-2026,Present,None,9,Suresh Babu,ramesh.nair863@company.com,9600346724,Training
+EMP864,Mohan Raj,HR,Executive,11-04-2026,Present,None,8,Priya Sharma,mohan.raj864@company.com,9457268531,Client Meeting
+EMP865,Varun Sharma,Marketing,Executive,13-01-2026,WFH,None,8,Suresh Babu,varun.sharma865@company.com,9100676692,Work From Home
+EMP866,Anitha Sharma,Finance,Analyst,30-05-2026,Present,None,9,Rahul Kumar,anitha.sharma866@company.com,9452380179,Client Meeting
+EMP867,Priya Singh,Operations,Team Lead,25-10-2026,Present,None,10,Kavitha Devi,priya.singh867@company.com,9872438912,Completed Tasks
+EMP868,Arun Raj,HR,Executive,02-03-2026,Leave,Earned Leave,0,Priya Sharma,arun.raj868@company.com,9819754728,Personal Leave
+EMP869,Rahul Das,Sales,Team Lead,12-08-2026,Present,None,10,Anitha Raj,rahul.das869@company.com,9561191046,Client Meeting
+EMP870,Ajay Reddy,Finance,Assistant Manager,17-10-2026,Present,None,10,Rahul Kumar,ajay.reddy870@company.com,9890897136,Client Meeting
+EMP871,Sneha Nair,IT,Assistant Manager,28-09-2026,Present,None,10,Deepak Nair,sneha.nair871@company.com,9858652406,Training
+EMP872,Deepak Kumar,HR,Executive,16-01-2026,Present,None,8,Priya Sharma,deepak.kumar872@company.com,9008940673,Training
+EMP873,Arun Singh,Sales,Manager,06-09-2026,Present,None,8,Anitha Raj,arun.singh873@company.com,9193884224,Completed Tasks
+EMP874,Ramesh Patel,IT,Assistant Manager,25-08-2026,Present,None,8,Deepak Nair,ramesh.patel874@company.com,9845676212,Completed Tasks
+EMP875,Sneha Reddy,Sales,Manager,31-01-2026,Present,None,9,Anitha Raj,sneha.reddy875@company.com,9377087083,Client Meeting
+EMP876,Lakshmi Patel,HR,Executive,23-05-2026,Present,None,8,Priya Sharma,lakshmi.patel876@company.com,9789323452,Training
+EMP877,Rahul Kumar,Operations,Team Lead,01-03-2026,Present,None,8,Kavitha Devi,rahul.kumar877@company.com,9126612808,Client Meeting
+EMP878,Sneha Singh,Marketing,Analyst,18-07-2026,Present,None,8,Suresh Babu,sneha.singh878@company.com,9651247453,On Time
+EMP879,Harish Patel,IT,Analyst,28-03-2026,Half Day,None,4,Deepak Nair,harish.patel879@company.com,9301888146,Half Day
+EMP880,Anitha Raj,IT,Assistant Manager,12-03-2026,Present,None,8,Deepak Nair,anitha.raj880@company.com,9965064884,On Time
+EMP881,Ajay Singh,Customer Support,Team Lead,18-01-2026,Present,None,10,Arjun Menon,ajay.singh881@company.com,9974217465,Training
+EMP882,Vijay Singh,Sales,Executive,01-02-2026,Present,None,9,Anitha Raj,vijay.singh882@company.com,9957288140,Client Meeting
+EMP883,Pooja Iyer,Operations,Team Lead,20-11-2026,Present,None,8,Kavitha Devi,pooja.iyer883@company.com,9181786510,On Time
+EMP884,Kavitha Patel,Marketing,Executive,17-08-2026,Present,None,10,Suresh Babu,kavitha.patel884@company.com,9830726409,Training
+EMP885,Kiran Reddy,Marketing,Manager,24-04-2026,Present,None,8,Suresh Babu,kiran.reddy885@company.com,9978536686,Regular Shift
+EMP886,Lakshmi Sharma,HR,Manager,23-12-2026,Present,None,9,Priya Sharma,lakshmi.sharma886@company.com,9715442409,Completed Tasks
+EMP887,Meena Raj,Sales,Manager,14-09-2026,Present,None,8,Anitha Raj,meena.raj887@company.com,9642056064,Completed Tasks
+EMP888,Arun Iyer,Marketing,Manager,04-02-2026,Present,None,10,Suresh Babu,arun.iyer888@company.com,9287734834,On Time
+EMP889,Lakshmi Patel,Operations,Team Lead,14-05-2026,Present,None,9,Kavitha Devi,lakshmi.patel889@company.com,9722587966,Training
+EMP890,Meena Menon,Customer Support,Executive,09-07-2026,Present,None,8,Arjun Menon,meena.menon890@company.com,9738618089,Client Meeting
+EMP891,Nisha Raj,Finance,Assistant Manager,22-03-2026,Present,None,9,Rahul Kumar,nisha.raj891@company.com,9274882124,Regular Shift
+EMP892,Kiran Das,Finance,Analyst,26-05-2026,WFH,None,8,Rahul Kumar,kiran.das892@company.com,9484774263,Work From Home
+EMP893,Varun Kumar,IT,Assistant Manager,11-07-2026,Present,None,9,Deepak Nair,varun.kumar893@company.com,9960999512,Completed Tasks
+EMP894,Anitha Reddy,IT,Analyst,16-09-2026,Present,None,10,Deepak Nair,anitha.reddy894@company.com,9863048665,On Time
+EMP895,Vijay Das,Sales,Team Lead,21-01-2026,Present,None,9,Anitha Raj,vijay.das895@company.com,9723536917,Regular Shift
+EMP896,Priya Iyer,Marketing,Executive,06-08-2026,Present,None,9,Suresh Babu,priya.iyer896@company.com,9362561713,On Time
+EMP897,Ajay Sharma,Operations,Senior Executive,16-12-2026,Present,None,10,Kavitha Devi,ajay.sharma897@company.com,9128645877,Completed Tasks
+EMP898,Arun Raj,Sales,Manager,10-11-2026,Present,None,10,Anitha Raj,arun.raj898@company.com,9327082736,Client Meeting
+EMP899,Pooja Menon,Operations,Team Lead,21-07-2026,Absent,Casual Leave,0,Kavitha Devi,pooja.menon899@company.com,9736231120,Absent
+EMP900,Harish Patel,Marketing,Manager,07-09-2026,Present,None,8,Suresh Babu,harish.patel900@company.com,9229968737,Client Meeting
+EMP901,Vijay Menon,HR,Senior Executive,19-12-2026,Present,None,9,Priya Sharma,vijay.menon901@company.com,9350405086,Client Meeting
+EMP902,Nisha Nair,Operations,Team Lead,27-06-2026,Present,None,8,Kavitha Devi,nisha.nair902@company.com,9632445204,On Time
+EMP903,Rahul Das,Sales,Executive,06-11-2026,Present,None,8,Anitha Raj,rahul.das903@company.com,9742486816,Regular Shift
+EMP904,Priya Iyer,IT,Team Lead,02-04-2026,WFH,None,8,Deepak Nair,priya.iyer904@company.com,9198022521,Work From Home
+EMP905,Ramesh Iyer,Finance,Assistant Manager,05-07-2026,Absent,Sick Leave,0,Rahul Kumar,ramesh.iyer905@company.com,9202040565,Absent
+EMP906,Harish Patel,Customer Support,Team Lead,13-06-2026,WFH,None,8,Arjun Menon,harish.patel906@company.com,9040746840,Work From Home
+EMP907,Rahul Iyer,Sales,Manager,13-09-2026,Present,None,10,Anitha Raj,rahul.iyer907@company.com,9757014064,Regular Shift
+EMP908,Meena Sharma,HR,Executive,17-02-2026,Present,None,8,Priya Sharma,meena.sharma908@company.com,9138990218,Regular Shift
+EMP909,Kavitha Iyer,IT,Team Lead,24-11-2026,Present,None,8,Deepak Nair,kavitha.iyer909@company.com,9517921462,Regular Shift
+EMP910,Rahul Singh,Operations,Senior Executive,05-03-2026,Leave,Sick Leave,0,Kavitha Devi,rahul.singh910@company.com,9717772707,Medical Leave
+EMP911,Pooja Reddy,Operations,Senior Executive,14-02-2026,Present,None,8,Kavitha Devi,pooja.reddy911@company.com,9938922503,Training
+EMP912,Kavitha Nair,Marketing,Manager,04-06-2026,Present,None,9,Suresh Babu,kavitha.nair912@company.com,9991229133,On Time
+EMP913,Sneha Reddy,HR,Executive,22-06-2026,Present,None,10,Priya Sharma,sneha.reddy913@company.com,9057415313,Client Meeting
+EMP914,Sneha Nair,HR,Senior Executive,03-03-2026,Present,None,10,Priya Sharma,sneha.nair914@company.com,9871681563,Regular Shift
+EMP915,Ramesh Patel,Marketing,Executive,31-01-2026,Present,None,9,Suresh Babu,ramesh.patel915@company.com,9290906479,Training
+EMP916,Ajay Iyer,Marketing,Analyst,09-11-2026,Present,None,8,Suresh Babu,ajay.iyer916@company.com,9359708442,Client Meeting
+EMP917,Nisha Iyer,IT,Analyst,11-12-2026,Present,None,9,Deepak Nair,nisha.iyer917@company.com,9204371800,Regular Shift
+EMP918,Meena Sharma,Sales,Manager,14-01-2026,WFH,None,8,Anitha Raj,meena.sharma918@company.com,9955644044,Work From Home
+EMP919,Deepak Kumar,Operations,Senior Executive,29-03-2026,Present,None,8,Kavitha Devi,deepak.kumar919@company.com,9093674458,Completed Tasks
+EMP920,Priya Iyer,Customer Support,Executive,27-09-2026,Present,None,10,Arjun Menon,priya.iyer920@company.com,9065549359,On Time
+EMP921,Nisha Das,Customer Support,Team Lead,16-10-2026,Present,None,9,Arjun Menon,nisha.das921@company.com,9360463635,Client Meeting
+EMP922,Priya Das,Customer Support,Executive,18-05-2026,Present,None,8,Arjun Menon,priya.das922@company.com,9915747097,Completed Tasks
+EMP923,Varun Kumar,Finance,Analyst,02-02-2026,Present,None,9,Rahul Kumar,varun.kumar923@company.com,9231120558,Completed Tasks
+EMP924,Deepak Menon,IT,Analyst,24-06-2026,Present,None,9,Deepak Nair,deepak.menon924@company.com,9089624448,Client Meeting
+EMP925,Meena Sharma,Customer Support,Analyst,13-02-2026,Absent,Sick Leave,0,Arjun Menon,meena.sharma925@company.com,9414638747,Absent
+EMP926,Meena Sharma,IT,Analyst,07-06-2026,Absent,Sick Leave,0,Deepak Nair,meena.sharma926@company.com,9210299370,Absent
+EMP927,Ramesh Patel,IT,Analyst,30-04-2026,Present,None,8,Deepak Nair,ramesh.patel927@company.com,9475185587,Completed Tasks
+EMP928,Mohan Singh,HR,Executive,03-01-2026,Leave,Earned Leave,0,Priya Sharma,mohan.singh928@company.com,9945917179,Family Function
+EMP929,Nisha Raj,Customer Support,Team Lead,20-05-2026,Present,None,8,Arjun Menon,nisha.raj929@company.com,9240958558,Client Meeting
+EMP930,Lakshmi Iyer,Finance,Analyst,25-01-2026,Present,None,10,Rahul Kumar,lakshmi.iyer930@company.com,9842111087,Client Meeting
+EMP931,Anitha Iyer,IT,Analyst,20-03-2026,Present,None,8,Deepak Nair,anitha.iyer931@company.com,9738649116,Completed Tasks
+EMP932,Lakshmi Patel,Finance,Assistant Manager,27-04-2026,WFH,None,8,Rahul Kumar,lakshmi.patel932@company.com,9165566113,Work From Home
+EMP933,Lakshmi Reddy,Finance,Analyst,29-05-2026,Leave,Earned Leave,0,Rahul Kumar,lakshmi.reddy933@company.com,9532353160,Personal Leave
+EMP934,Pooja Das,Marketing,Executive,25-11-2026,Half Day,None,4,Suresh Babu,pooja.das934@company.com,9393244632,Half Day
+EMP935,Mohan Reddy,Finance,Analyst,26-02-2026,Present,None,8,Rahul Kumar,mohan.reddy935@company.com,9456298675,Client Meeting
+EMP936,Deepak Menon,Customer Support,Analyst,09-04-2026,Present,None,9,Arjun Menon,deepak.menon936@company.com,9764920329,Training
+EMP937,Deepak Iyer,Marketing,Executive,22-03-2026,Present,None,9,Suresh Babu,deepak.iyer937@company.com,9058865580,Regular Shift
+EMP938,Harish Menon,IT,Assistant Manager,02-06-2026,Present,None,9,Deepak Nair,harish.menon938@company.com,9675612659,Completed Tasks
+EMP939,Ajay Sharma,Operations,Executive,14-11-2026,Present,None,10,Kavitha Devi,ajay.sharma939@company.com,9111110208,Training
+EMP940,Deepak Menon,Customer Support,Analyst,05-11-2026,Present,None,9,Arjun Menon,deepak.menon940@company.com,9473102141,Regular Shift
+EMP941,Priya Iyer,Finance,Assistant Manager,04-11-2026,Present,None,10,Rahul Kumar,priya.iyer941@company.com,9750614974,On Time
+EMP942,Varun Das,Finance,Analyst,10-03-2026,Present,None,8,Rahul Kumar,varun.das942@company.com,9793234783,Client Meeting
+EMP943,Harish Iyer,Customer Support,Executive,17-02-2026,Present,None,9,Arjun Menon,harish.iyer943@company.com,9635199332,Regular Shift
+EMP944,Varun Raj,Finance,Assistant Manager,11-04-2026,Present,None,8,Rahul Kumar,varun.raj944@company.com,9780937050,Training
+EMP945,Kavitha Kumar,Operations,Senior Executive,02-01-2026,Present,None,8,Kavitha Devi,kavitha.kumar945@company.com,9850070481,On Time
+EMP946,Pooja Kumar,Marketing,Executive,22-08-2026,Leave,Earned Leave,0,Suresh Babu,pooja.kumar946@company.com,9863105864,Personal Leave
+EMP947,Nisha Singh,Operations,Team Lead,07-09-2026,Present,None,9,Kavitha Devi,nisha.singh947@company.com,9737850075,Regular Shift
+EMP948,Ramesh Reddy,Customer Support,Analyst,11-12-2026,WFH,None,8,Arjun Menon,ramesh.reddy948@company.com,9154512544,Work From Home
+EMP949,Varun Nair,Sales,Team Lead,05-05-2026,Present,None,9,Anitha Raj,varun.nair949@company.com,9724537411,Regular Shift
+EMP950,Ajay Menon,Sales,Team Lead,02-04-2026,Present,None,10,Anitha Raj,ajay.menon950@company.com,9556005007,Regular Shift
+EMP951,Pooja Kumar,HR,Manager,23-12-2026,Leave,Loss of Pay,0,Priya Sharma,pooja.kumar951@company.com,9575760843,Medical Leave
+EMP952,Divya Nair,Sales,Team Lead,19-07-2026,Present,None,9,Anitha Raj,divya.nair952@company.com,9218437593,Training
+EMP953,Lakshmi Raj,HR,Senior Executive,28-08-2026,Present,None,10,Priya Sharma,lakshmi.raj953@company.com,9923730246,Completed Tasks
+EMP954,Lakshmi Iyer,HR,Executive,16-12-2026,Present,None,8,Priya Sharma,lakshmi.iyer954@company.com,9707977609,Completed Tasks
+EMP955,Lakshmi Das,HR,Manager,21-01-2026,Present,None,10,Priya Sharma,lakshmi.das955@company.com,9522352106,Client Meeting
+EMP956,Pooja Singh,Marketing,Analyst,11-12-2026,Present,None,9,Suresh Babu,pooja.singh956@company.com,9289361692,Completed Tasks
+EMP957,Divya Menon,Finance,Assistant Manager,07-07-2026,Present,None,10,Rahul Kumar,divya.menon957@company.com,9250068578,On Time
+EMP958,Suresh Reddy,Customer Support,Executive,20-09-2026,Present,None,9,Arjun Menon,suresh.reddy958@company.com,9231786459,Client Meeting
+EMP959,Deepak Reddy,Operations,Senior Executive,11-02-2026,Present,None,10,Kavitha Devi,deepak.reddy959@company.com,9178523392,Training
+EMP960,Anitha Iyer,Marketing,Manager,05-07-2026,Half Day,None,4,Suresh Babu,anitha.iyer960@company.com,9057374482,Half Day
+EMP961,Meena Das,Finance,Assistant Manager,09-01-2026,Present,None,10,Rahul Kumar,meena.das961@company.com,9525042273,On Time
+EMP962,Mohan Kumar,Sales,Executive,16-08-2026,Leave,Earned Leave,0,Anitha Raj,mohan.kumar962@company.com,9867412535,Family Function
+EMP963,Rahul Reddy,Marketing,Executive,22-05-2026,Present,None,8,Suresh Babu,rahul.reddy963@company.com,9858833558,On Time
+EMP964,Ramesh Iyer,Operations,Executive,25-10-2026,Present,None,10,Kavitha Devi,ramesh.iyer964@company.com,9906590462,Client Meeting
+EMP965,Anitha Singh,Marketing,Analyst,10-07-2026,Present,None,8,Suresh Babu,anitha.singh965@company.com,9230296600,On Time
+EMP966,Rahul Patel,Customer Support,Team Lead,23-05-2026,Present,None,10,Arjun Menon,rahul.patel966@company.com,9405775880,Completed Tasks
+EMP967,Pooja Sharma,Finance,Assistant Manager,19-01-2026,Present,None,10,Rahul Kumar,pooja.sharma967@company.com,9258819010,Client Meeting
+EMP968,Sneha Kumar,HR,Senior Executive,15-11-2026,Present,None,8,Priya Sharma,sneha.kumar968@company.com,9121956128,Completed Tasks
+EMP969,Kiran Iyer,IT,Assistant Manager,23-02-2026,Present,None,8,Deepak Nair,kiran.iyer969@company.com,9643106772,Regular Shift
+EMP970,Kavitha Menon,Finance,Senior Executive,07-02-2026,Present,None,8,Rahul Kumar,kavitha.menon970@company.com,9108590056,Training
+EMP971,Ramesh Kumar,Operations,Executive,30-08-2026,WFH,None,8,Kavitha Devi,ramesh.kumar971@company.com,9339360890,Work From Home
+EMP972,Arun Reddy,Finance,Assistant Manager,26-06-2026,Present,None,8,Rahul Kumar,arun.reddy972@company.com,9745199222,Regular Shift
+EMP973,Rahul Das,IT,Team Lead,24-06-2026,Present,None,10,Deepak Nair,rahul.das973@company.com,9781568023,Completed Tasks
+EMP974,Kiran Nair,Sales,Team Lead,02-09-2026,Absent,Casual Leave,0,Anitha Raj,kiran.nair974@company.com,9303182753,Absent
+EMP975,Varun Singh,Operations,Senior Executive,31-10-2026,Present,None,9,Kavitha Devi,varun.singh975@company.com,9118612237,Completed Tasks
+EMP976,Vijay Kumar,IT,Team Lead,08-03-2026,Present,None,8,Deepak Nair,vijay.kumar976@company.com,9115284315,Regular Shift
+EMP977,Ajay Kumar,Finance,Analyst,20-01-2026,Present,None,9,Rahul Kumar,ajay.kumar977@company.com,9408977214,On Time
+EMP978,Nisha Singh,Sales,Executive,09-11-2026,Present,None,9,Anitha Raj,nisha.singh978@company.com,9816864506,Completed Tasks
+EMP979,Deepak Reddy,Customer Support,Team Lead,03-12-2026,Present,None,10,Arjun Menon,deepak.reddy979@company.com,9284566619,Regular Shift
+EMP980,Vijay Raj,Customer Support,Analyst,05-10-2026,Present,None,10,Arjun Menon,vijay.raj980@company.com,9307215759,Training
+EMP981,Meena Patel,Customer Support,Team Lead,23-12-2026,Present,None,10,Arjun Menon,meena.patel981@company.com,9887605752,Completed Tasks
+EMP982,Priya Patel,IT,Team Lead,03-09-2026,Present,None,9,Deepak Nair,priya.patel982@company.com,9631336326,Training
+EMP983,Lakshmi Menon,Operations,Senior Executive,26-06-2026,WFH,None,8,Kavitha Devi,lakshmi.menon983@company.com,9386613817,Work From Home
+EMP984,Sneha Menon,Customer Support,Analyst,02-02-2026,Present,None,10,Arjun Menon,sneha.menon984@company.com,9782618793,Client Meeting
+EMP985,Deepak Reddy,Operations,Senior Executive,02-07-2026,Present,None,8,Kavitha Devi,deepak.reddy985@company.com,9981293794,Completed Tasks
+EMP986,Anitha Iyer,Customer Support,Team Lead,21-02-2026,Leave,Casual Leave,0,Arjun Menon,anitha.iyer986@company.com,9912960671,Approved Leave
+EMP987,Vijay Raj,HR,Senior Executive,04-10-2026,WFH,None,8,Priya Sharma,vijay.raj987@company.com,9425518020,Work From Home
+EMP988,Meena Das,Operations,Executive,10-02-2026,Present,None,10,Kavitha Devi,meena.das988@company.com,9658879449,On Time
+EMP989,Ajay Menon,Finance,Assistant Manager,17-10-2026,Leave,Loss of Pay,0,Rahul Kumar,ajay.menon989@company.com,9490501584,Medical Leave
+EMP990,Varun Raj,HR,Senior Executive,23-10-2026,Present,None,9,Priya Sharma,varun.raj990@company.com,9761174793,On Time
+EMP991,Mohan Reddy,HR,Senior Executive,11-03-2026,Present,None,9,Priya Sharma,mohan.reddy991@company.com,9193653406,Regular Shift
+EMP992,Rahul Iyer,HR,Senior Executive,03-05-2026,WFH,None,8,Priya Sharma,rahul.iyer992@company.com,9350369676,Work From Home
+EMP993,Rahul Patel,Sales,Manager,11-09-2026,Present,None,9,Anitha Raj,rahul.patel993@company.com,9484158442,Client Meeting
+EMP994,Vijay Menon,Operations,Executive,06-03-2026,WFH,None,8,Kavitha Devi,vijay.menon994@company.com,9784633364,Work From Home
+EMP995,Ramesh Iyer,Finance,Assistant Manager,09-08-2026,WFH,None,8,Rahul Kumar,ramesh.iyer995@company.com,9863135467,Work From Home
+EMP996,Rahul Nair,Sales,Executive,25-10-2026,Present,None,8,Anitha Raj,rahul.nair996@company.com,9339109807,Client Meeting
+EMP997,Harish Menon,HR,Senior Executive,02-04-2026,Present,None,10,Priya Sharma,harish.menon997@company.com,9474541105,Client Meeting
+EMP998,Mohan Reddy,Marketing,Analyst,25-10-2026,Present,None,10,Suresh Babu,mohan.reddy998@company.com,9987647969,On Time
+EMP999,Priya Sharma,Sales,Team Lead,21-04-2026,WFH,None,8,Anitha Raj,priya.sharma999@company.com,9775687076,Work From Home
+EMP1000,Anitha Raj,HR,Manager,31-03-2026,Present,None,8,Priya Sharma,anitha.raj1000@company.com,9091068041,Completed Tasks
